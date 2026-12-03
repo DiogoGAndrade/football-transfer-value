@@ -3,6 +3,8 @@
 Plain HTML, CSS and one script, with no library, build step or network request.
 The numbers come from `data.js`.
 
+Live: <https://football-transfer-value.pages.dev/>
+
 ## Run it locally
 
 Opening `index.html` directly in a browser works (checked in Chrome). The

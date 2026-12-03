@@ -2,6 +2,8 @@
 
 An independent Data Science portfolio project by Diogo Andrade.
 
+## [Live demo →](https://football-transfer-value.pages.dev/)
+
 **Question the data can answer:** how well can the *reported* fee of a paid,
 permanent summer transfer be estimated from information available beforehand?
 
@@ -60,8 +62,8 @@ Two summer windows, 2024 and 2025 (315 transfers), scored once.
 
 ## Application
 
-A static page in [site/](site/README.md) presents these results as aggregates.
-It names no player or club and offers no estimate for a real individual.
+A static page, [live here](https://football-transfer-value.pages.dev/) with its
+source in [site/](site/README.md), presents these results as aggregates. It names no player or club and offers no estimate for a real individual.
 
 ![Where the model fails, by reported fee](docs/screenshots/failures.png)
 

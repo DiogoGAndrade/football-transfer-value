@@ -1,0 +1,25 @@
+# Fixed historical cohort definition.
+# Revision ids are pinned in configs/wikipedia_revisions.json so that a fresh
+# checkout rebuilds the same cohort.
+
+[wikipedia]
+api = "https://en.wikipedia.org/w/api.php"
+licence = "CC BY-SA 4.0"
+countries = ["English", "Spanish", "Italian", "Portuguese", "Scottish", "Belgian", "Dutch"]
+years = [2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+title_template = "List of {country} football transfers summer {year}"
+batch_size = 8
+
+# Rows citing any of these domains are excluded from modelling.
+[exclusions]
+domain_patterns = ["transfermarkt."]
+
+# Wyscout open data (Pappalardo et al. 2019), used for the join-feasibility audit.
+[wyscout]
+licence = "CC BY 4.0"
+doi = "10.6084/m9.figshare.c.4415000.v5"
+
+[wyscout.files]
+"players.json" = { url = "https://ndownloader.figshare.com/files/15073721", md5 = "f28ddf6326281efeda6488b2169f5609", version = "10.6084/m9.figshare.7765196.v3" }
+"teams.json" = { url = "https://ndownloader.figshare.com/files/15073697", md5 = "1381ff9449f21105090729cf0e086b5b", version = "10.6084/m9.figshare.7765310.v3" }
+"matches.zip" = { url = "https://ndownloader.figshare.com/files/14464622", md5 = "51d80beb17480919f69a53a0152c2d71", version = "10.6084/m9.figshare.7770422.v1" }

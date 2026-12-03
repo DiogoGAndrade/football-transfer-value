@@ -1,0 +1,2084 @@
+{
+ "files": {
+  "data/raw/ecb/exr_monthly.csv": {
+   "url": "https://data-api.ecb.europa.eu/service/data/EXR/M.GBP+USD.EUR.SP00.A",
+   "version": "2014-01..2025-12",
+   "licence": "ESCB statistics reuse policy: free reuse with source acknowledged",
+   "retrieved_utc": "2026-12-02T23:53:01Z",
+   "bytes": 62874,
+   "sha256": "2f1ec9511131d6323166a93c0efb6088053a24453b4733cf71371d52c3f01bc1"
+  },
+  "data/raw/wikidata/clubs-28d96236e4ccfb24.json": {
+   "url": "https://query.wikidata.org/sparql",
+   "version": "query clubs-28d96236e4ccfb24",
+   "licence": "CC0 1.0",
+   "retrieved_utc": "2026-12-03T08:54:24Z",
+   "bytes": 31516,
+   "sha256": "89f4a456a4cf12f9cb63602a98db6fe966a2e129413ee40efe0cd3aaf99a6088"
+  },
+  "data/raw/wikidata/clubs-301d292112453845.json": {
+   "url": "https://query.wikidata.org/sparql",
+   "version": "query clubs-301d292112453845",
+   "licence": "CC0 1.0",
+   "retrieved_utc": "2026-12-03T08:55:11Z",
+   "bytes": 30919,
+   "sha256": "0174e92a9d4d5a492dd733e558e48c669f5d40aea416773b362cbf39aff79195"
+  },
+  "data/raw/wikidata/clubs-48639d5f204eaea8.json": {
+   "url": "https://query.wikidata.org/sparql",
+   "version": "query clubs-48639d5f204eaea8",
+   "licence": "CC0 1.0",
+   "retrieved_utc": "2026-12-03T08:55:28Z",
+   "bytes": 15129,
+   "sha256": "ffb5da59c19ae1151fe3d680f236509fdd1e9e8f9765524c0681e8b425840093"
+  },
+  "data/raw/wikidata/clubs-531fba900d123c5a.json": {
+   "url": "https://query.wikidata.org/sparql",
+   "version": "query clubs-531fba900d123c5a",
+   "licence": "CC0 1.0",
+   "retrieved_utc": "2026-12-03T08:54:33Z",
+   "bytes": 30986,
+   "sha256": "06be1e8811bd77ba149c974e652edb439308388b039be8a1401d4a207d884cd8"
+  },
+  "data/raw/wikidata/clubs-5b109ae582840a51.json": {
+   "url": "https://query.wikidata.org/sparql",
+   "version": "query clubs-5b109ae582840a51",
+   "licence": "CC0 1.0",
+   "retrieved_utc": "2026-12-03T08:55:01Z",
+   "bytes": 31322,
+   "sha256": "7ad56da245d1bc3683272ebb297e767c16297d8b86f3e00f4c8d0a5a88f223ed"
+  },
+  "data/raw/wikidata/clubs-5c9e9c2c276c53b4.json": {
+   "url": "https://query.wikidata.org/sparql",
+   "version": "query clubs-5c9e9c2c276c53b4",
+   "licence": "CC0 1.0",
+   "retrieved_utc": "2026-12-03T08:55:21Z",
+   "bytes": 30831,
+   "sha256": "26409b7fc40d4d1ec19e95a1f15e1a24ea419970311cd1b0de92c8dfd1933250"
+  },
+  "data/raw/wikidata/clubs-9d09fa52f5f5543a.json": {
+   "url": "https://query.wikidata.org/sparql",
+   "version": "query clubs-9d09fa52f5f5543a",
+   "licence": "CC0 1.0",
+   "retrieved_utc": "2026-12-03T08:54:14Z",
+   "bytes": 30950,
+   "sha256": "d3729a478349a1fdda04ab1a6d70f8a5d2ad0f81feba468449e525ec1bc20bc9"
+  },
+  "data/raw/wikidata/clubs-c4a7e0a94f03cc56.json": {
+   "url": "https://query.wikidata.org/sparql",
+   "version": "query clubs-c4a7e0a94f03cc56",
+   "licence": "CC0 1.0",
+   "retrieved_utc": "2026-12-03T08:54:42Z",
+   "bytes": 30901,
+   "sha256": "1a32c75cb5d73727978bbfdeed9de1af2b4b78968b1bcd7e0ac46d1a3712d325"
+  },
+  "data/raw/wikidata/clubs-cd17436faf1c1edc.json": {
+   "url": "https://query.wikidata.org/sparql",
+   "version": "query clubs-cd17436faf1c1edc",
+   "licence": "CC0 1.0",
+   "retrieved_utc": "2026-12-03T08:53:54Z",
+   "bytes": 30886,
+   "sha256": "0820a78984cfb21236cf301a8b3f9ce8cfd00a59566a1dfcd0811e1dec4b990f"
+  },
+  "data/raw/wikidata/clubs-dda34295bda8c4b3.json": {
+   "url": "https://query.wikidata.org/sparql",
+   "version": "query clubs-dda34295bda8c4b3",
+   "licence": "CC0 1.0",
+   "retrieved_utc": "2026-12-03T08:54:52Z",
+   "bytes": 31379,
+   "sha256": "06ebca4cc7eaf76e46fb9b7fb621cadb6cec92f0449c593a2923bfaa01648693"
+  },
+  "data/raw/wikidata/players-0a54b038345f6e09.json": {
+   "url": "https://query.wikidata.org/sparql",
+   "version": "query players-0a54b038345f6e09",
+   "licence": "CC0 1.0",
+   "retrieved_utc": "2026-12-03T08:51:05Z",
+   "bytes": 129971,
+   "sha256": "ad579b91b15d1a86000b6d8237e8f9485fdf68ec8d103197bd183893066720b0"
+  },
+  "data/raw/wikidata/players-204705093bf44d59.json": {
+   "url": "https://query.wikidata.org/sparql",
+   "version": "query players-204705093bf44d59",
+   "licence": "CC0 1.0",
+   "retrieved_utc": "2026-12-03T08:52:39Z",
+   "bytes": 130274,
+   "sha256": "b10821351e3c16599e1adff1e521eedf2a8e2b51ffefadaf3e5b9fce63f8185f"
+  },
+  "data/raw/wikidata/players-28daabcdc5991651.json": {
+   "url": "https://query.wikidata.org/sparql",
+   "version": "query players-28daabcdc5991651",
+   "licence": "CC0 1.0",
+   "retrieved_utc": "2026-12-03T08:53:07Z",
+   "bytes": 131278,
+   "sha256": "7a79b44a81c2d449671df1c1e3b6652ee51b506728ec7adcac28b3d4e71d51d7"
+  },
+  "data/raw/wikidata/players-2af061ed775e5a43.json": {
+   "url": "https://query.wikidata.org/sparql",
+   "version": "query players-2af061ed775e5a43",
+   "licence": "CC0 1.0",
+   "retrieved_utc": "2026-12-03T08:49:53Z",
+   "bytes": 128189,
+   "sha256": "a41e23a2fd64e495ef0f14365b5d1d37977722dc8d0c7fbe254b650d7ba308eb"
+  },
+  "data/raw/wikidata/players-2baef2c84e6f7fcd.json": {
+   "url": "https://query.wikidata.org/sparql",
+   "version": "query players-2baef2c84e6f7fcd",
+   "licence": "CC0 1.0",
+   "retrieved_utc": "2026-12-03T08:53:45Z",
+   "bytes": 28810,
+   "sha256": "a01083a245c6afc56b67d2f73b1e90db9b601f32299cda22599dd0b5ccef0c01"
+  },
+  "data/raw/wikidata/players-302c6245109eba87.json": {
+   "url": "https://query.wikidata.org/sparql",
+   "version": "query players-302c6245109eba87",
+   "licence": "CC0 1.0",
+   "retrieved_utc": "2026-12-03T08:50:30Z",
+   "bytes": 124080,
+   "sha256": "346e16184438a81965064ff35cf2acc77e0b18986581c9f3c3aa5eb505507e6a"
+  },
+  "data/raw/wikidata/players-43da4ff4fb84a7a0.json": {
+   "url": "https://query.wikidata.org/sparql",
+   "version": "query players-43da4ff4fb84a7a0",
+   "licence": "CC0 1.0",
+   "retrieved_utc": "2026-12-03T08:50:48Z",
+   "bytes": 126946,
+   "sha256": "f18fd0c8c9508ec7e1d906f2db3539e7cd67f9e99ae294b2380bb9f3d90d6056"
+  },
+  "data/raw/wikidata/players-4fa8622a524d1401.json": {
+   "url": "https://query.wikidata.org/sparql",
+   "version": "query players-4fa8622a524d1401",
+   "licence": "CC0 1.0",
+   "retrieved_utc": "2026-12-03T08:50:01Z",
+   "bytes": 131228,
+   "sha256": "37aa26198c87badd79169a21aef6ed5b7242a4a5d548a52f5140e7fa60267d65"
+  },
+  "data/raw/wikidata/players-4fd37dd3aa14049f.json": {
+   "url": "https://query.wikidata.org/sparql",
+   "version": "query players-4fd37dd3aa14049f",
+   "licence": "CC0 1.0",
+   "retrieved_utc": "2026-12-03T08:46:39Z",
+   "bytes": 122677,
+   "sha256": "902d28c4f0ab97e3a46bf7893e7890031971e81cbc41c2debba471d7f2522d43"
+  },
+  "data/raw/wikidata/players-56ce8596275bfb5d.json": {
+   "url": "https://query.wikidata.org/sparql",
+   "version": "query players-56ce8596275bfb5d",
+   "licence": "CC0 1.0",
+   "retrieved_utc": "2026-12-03T08:50:39Z",
+   "bytes": 135637,
+   "sha256": "f39736928a5ec54671b5b863f36ff692b20ee3af49d8df3ff798b4b02ef681d4"
+  },
+  "data/raw/wikidata/players-60a404c496a02e7c.json": {
+   "url": "https://query.wikidata.org/sparql",
+   "version": "query players-60a404c496a02e7c",
+   "licence": "CC0 1.0",
+   "retrieved_utc": "2026-12-03T08:53:27Z",
+   "bytes": 119563,
+   "sha256": "08e64576b0cb85bdd01bcc171ca88173b3f7ab5093eaed5885f0d92480683363"
+  },
+  "data/raw/wikidata/players-64c4231580f1d4c1.json": {
+   "url": "https://query.wikidata.org/sparql",
+   "version": "query players-64c4231580f1d4c1",
+   "licence": "CC0 1.0",
+   "retrieved_utc": "2026-12-03T08:47:45Z",
+   "bytes": 129471,
+   "sha256": "4524cb9156944cb5f899aa4b9d19436833e00821316b498e8614b821b1970d66"
+  },
+  "data/raw/wikidata/players-722f836f34d3e988.json": {
+   "url": "https://query.wikidata.org/sparql",
+   "version": "query players-722f836f34d3e988",
+   "licence": "CC0 1.0",
+   "retrieved_utc": "2026-12-03T08:48:21Z",
+   "bytes": 133680,
+   "sha256": "73dc99d18c04f1697b391cca11e25adf43b38a4cd9cbd9fb9eb865d8c398b35d"
+  },
+  "data/raw/wikidata/players-7341d4b6bbc5c108.json": {
+   "url": "https://query.wikidata.org/sparql",
+   "version": "query players-7341d4b6bbc5c108",
+   "licence": "CC0 1.0",
+   "retrieved_utc": "2026-12-03T08:51:24Z",
+   "bytes": 129291,
+   "sha256": "52cb8515b82c6c651385ddefe6fc72ce89b9e3eb4109ab0689e360c2c3c36972"
+  },
+  "data/raw/wikidata/players-76ee97aec65ce89f.json": {
+   "url": "https://query.wikidata.org/sparql",
+   "version": "query players-76ee97aec65ce89f",
+   "licence": "CC0 1.0",
+   "retrieved_utc": "2026-12-03T08:51:13Z",
+   "bytes": 122264,
+   "sha256": "c9df625ebc5ec184336bfefb1d917e62592724c96d0a77d0d2d8b1b68d56026f"
+  },
+  "data/raw/wikidata/players-8039f232d9e2ef4a.json": {
+   "url": "https://query.wikidata.org/sparql",
+   "version": "query players-8039f232d9e2ef4a",
+   "licence": "CC0 1.0",
+   "retrieved_utc": "2026-12-03T08:52:30Z",
+   "bytes": 127358,
+   "sha256": "4281682c7ab0a82da50d4875c406b6e5aca7c04f3c6edc9b8e4a847cb2d47ac6"
+  },
+  "data/raw/wikidata/players-8809286a4f84bd16.json": {
+   "url": "https://query.wikidata.org/sparql",
+   "version": "query players-8809286a4f84bd16",
+   "licence": "CC0 1.0",
+   "retrieved_utc": "2026-12-03T08:50:11Z",
+   "bytes": 133517,
+   "sha256": "aa8d4b7f814efd034db65c0e7e68b109e4e1cffd0a9f7a558bed4738de4a644d"
+  },
+  "data/raw/wikidata/players-9cfafe99e8f3b283.json": {
+   "url": "https://query.wikidata.org/sparql",
+   "version": "query players-9cfafe99e8f3b283",
+   "licence": "CC0 1.0",
+   "retrieved_utc": "2026-12-03T08:48:49Z",
+   "bytes": 125891,
+   "sha256": "52e341d4136e8b527ff162dfea28f285de253dabd4cb66c01220ac5bb4312cd5"
+  },
+  "data/raw/wikidata/players-9fdfa0e3100eda9f.json": {
+   "url": "https://query.wikidata.org/sparql",
+   "version": "query players-9fdfa0e3100eda9f",
+   "licence": "CC0 1.0",
+   "retrieved_utc": "2026-12-03T08:48:29Z",
+   "bytes": 133590,
+   "sha256": "32253b898eddba093f9d9bd3d7e4ed333f2f9fb77d2701202aa7ca1efa87d3eb"
+  },
+  "data/raw/wikidata/players-a713cf90d26316c4.json": {
+   "url": "https://query.wikidata.org/sparql",
+   "version": "query players-a713cf90d26316c4",
+   "licence": "CC0 1.0",
+   "retrieved_utc": "2026-12-03T08:47:06Z",
+   "bytes": 120260,
+   "sha256": "a4f386e9123150a96296c6191ada9f8491ec654156d1dd5878832faf2064da61"
+  },
+  "data/raw/wikidata/players-ae39acaad6e2a40c.json": {
+   "url": "https://query.wikidata.org/sparql",
+   "version": "query players-ae39acaad6e2a40c",
+   "licence": "CC0 1.0",
+   "retrieved_utc": "2026-12-03T08:47:25Z",
+   "bytes": 122662,
+   "sha256": "7d82bccab9b857abbe19f94acb75458245cd1ba806c0972fca4a47c215b6d8ab"
+  },
+  "data/raw/wikidata/players-aea97ab35cc4e1fa.json": {
+   "url": "https://query.wikidata.org/sparql",
+   "version": "query players-aea97ab35cc4e1fa",
+   "licence": "CC0 1.0",
+   "retrieved_utc": "2026-12-03T08:50:22Z",
+   "bytes": 130108,
+   "sha256": "5c9c479fb5dcbbbc1f38e83b14726d880d8ee7128d9dfcc6a09c14dbe00946b8"
+  },
+  "data/raw/wikidata/players-b00d6240b29248ff.json": {
+   "url": "https://query.wikidata.org/sparql",
+   "version": "query players-b00d6240b29248ff",
+   "licence": "CC0 1.0",
+   "retrieved_utc": "2026-12-03T08:48:41Z",
+   "bytes": 128232,
+   "sha256": "04f7196680413a2266dcb8b5b98002a6bb83213823498558533e35c909f91b8c"
+  },
+  "data/raw/wikidata/players-b1ce6b8bbe85f32c.json": {
+   "url": "https://query.wikidata.org/sparql",
+   "version": "query players-b1ce6b8bbe85f32c",
+   "licence": "CC0 1.0",
+   "retrieved_utc": "2026-12-03T08:47:36Z",
+   "bytes": 127740,
+   "sha256": "237d4a4d6e26cf4bcfdcb480b0ea9ddb0ba3f29cb91d5e8145480d7a2e96d419"
+  },
+  "data/raw/wikidata/players-b1d4be18e83d71fe.json": {
+   "url": "https://query.wikidata.org/sparql",
+   "version": "query players-b1d4be18e83d71fe",
+   "licence": "CC0 1.0",
+   "retrieved_utc": "2026-12-03T08:51:39Z",
+   "bytes": 127576,
+   "sha256": "46e9ee1989d33e6d845862daa5dae582e415f85a4ae71e4cbe9fea1c80daf494"
+  },
+  "data/raw/wikidata/players-bab471f488637543.json": {
+   "url": "https://query.wikidata.org/sparql",
+   "version": "query players-bab471f488637543",
+   "licence": "CC0 1.0",
+   "retrieved_utc": "2026-12-03T08:47:16Z",
+   "bytes": 113092,
+   "sha256": "670ac7a39c0b728c0c42d2dd8ba183099c298e940d4b36f7a41fd779142c8ba2"
+  },
+  "data/raw/wikidata/players-be8d34ea2ee26fef.json": {
+   "url": "https://query.wikidata.org/sparql",
+   "version": "query players-be8d34ea2ee26fef",
+   "licence": "CC0 1.0",
+   "retrieved_utc": "2026-12-03T08:48:13Z",
+   "bytes": 129814,
+   "sha256": "bede0e01fba5389f685a20c1957d1fa1b4985b21fa21ffb83e02ff25d2e1dbe6"
+  },
+  "data/raw/wikidata/players-bf3a4e5a406f3ed1.json": {
+   "url": "https://query.wikidata.org/sparql",
+   "version": "query players-bf3a4e5a406f3ed1",
+   "licence": "CC0 1.0",
+   "retrieved_utc": "2026-12-03T08:53:15Z",
+   "bytes": 129740,
+   "sha256": "0e1387596cff23c7d81a9f0e1873fc6c1d355da72ac0b66129b5897cfba09c62"
+  },
+  "data/raw/wikidata/players-bf80a07b1db8aba6.json": {
+   "url": "https://query.wikidata.org/sparql",
+   "version": "query players-bf80a07b1db8aba6",
+   "licence": "CC0 1.0",
+   "retrieved_utc": "2026-12-03T08:52:07Z",
+   "bytes": 127546,
+   "sha256": "8fbd3e19198ae4dea7b45b42c0f9ff891e42001c842d841b482208e87386fef2"
+  },
+  "data/raw/wikidata/players-c53b1028aa4b3d80.json": {
+   "url": "https://query.wikidata.org/sparql",
+   "version": "query players-c53b1028aa4b3d80",
+   "licence": "CC0 1.0",
+   "retrieved_utc": "2026-12-03T08:52:15Z",
+   "bytes": 126297,
+   "sha256": "ee1ea31fb11e2d1d5c743be6aac17a54668ae9e481d75fe7ce4213205552150d"
+  },
+  "data/raw/wikidata/players-d1895be8fd8e6d82.json": {
+   "url": "https://query.wikidata.org/sparql",
+   "version": "query players-d1895be8fd8e6d82",
+   "licence": "CC0 1.0",
+   "retrieved_utc": "2026-12-03T08:51:32Z",
+   "bytes": 133713,
+   "sha256": "e8bab64e01bee216f18ecf8b97f832002ad11d53bc71994be34619eac01a0b9b"
+  },
+  "data/raw/wikidata/players-d9cdc61a7d83e9fe.json": {
+   "url": "https://query.wikidata.org/sparql",
+   "version": "query players-d9cdc61a7d83e9fe",
+   "licence": "CC0 1.0",
+   "retrieved_utc": "2026-12-03T08:46:31Z",
+   "bytes": 126474,
+   "sha256": "8fb530a2f35f47119cc211ba8732160b4b8ead29d7d356ceb675dd5240226745"
+  },
+  "data/raw/wikidata/players-e9f3dea161c1e486.json": {
+   "url": "https://query.wikidata.org/sparql",
+   "version": "query players-e9f3dea161c1e486",
+   "licence": "CC0 1.0",
+   "retrieved_utc": "2026-12-03T08:49:06Z",
+   "bytes": 129920,
+   "sha256": "5ea5e2138a6ef0a4bd55d57976fb41bad75609bef821855b4a761fde79895340"
+  },
+  "data/raw/wikidata/players-eee2257f3473309c.json": {
+   "url": "https://query.wikidata.org/sparql",
+   "version": "query players-eee2257f3473309c",
+   "licence": "CC0 1.0",
+   "retrieved_utc": "2026-12-03T08:46:22Z",
+   "bytes": 123554,
+   "sha256": "d513d3de9f26bb0d790edd7848957d626d1c1876be10e7f9ef9e8293f0a60ea1"
+  },
+  "data/raw/wikidata/players-f57ba6deb3525298.json": {
+   "url": "https://query.wikidata.org/sparql",
+   "version": "query players-f57ba6deb3525298",
+   "licence": "CC0 1.0",
+   "retrieved_utc": "2026-12-03T08:52:22Z",
+   "bytes": 131569,
+   "sha256": "b68e25ec0496dcaf7c6247d2a450d5b540df22d2c6d7b7323727d36f5e06ee55"
+  },
+  "data/raw/wikidata/players-fcc75540c2a8ff17.json": {
+   "url": "https://query.wikidata.org/sparql",
+   "version": "query players-fcc75540c2a8ff17",
+   "licence": "CC0 1.0",
+   "retrieved_utc": "2026-12-03T08:46:13Z",
+   "bytes": 120602,
+   "sha256": "1a2f914f6c756cdeabfd268e6f0d03aa1a588770ebbfaa3343ebd808766599b6"
+  },
+  "data/raw/wikidata/titles-0326a166288ea44a.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-0326a166288ea44a",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:41:34Z",
+   "bytes": 5051,
+   "sha256": "5e35eeb84e16282e95d50a2cd9a0b1044bb65093cf6f36ce15cdc996d1cb8948"
+  },
+  "data/raw/wikidata/titles-05d3ae7352b0e0b2.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-05d3ae7352b0e0b2",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:40:47Z",
+   "bytes": 5671,
+   "sha256": "2af0963fa235add239d52d26f94f9a310b4d1c834627d9372989b41bc67a7cb1"
+  },
+  "data/raw/wikidata/titles-075693f05c57f7ab.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-075693f05c57f7ab",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:46:06Z",
+   "bytes": 860,
+   "sha256": "f0f3a3c12d4dd335fbad97c7015483a1326de6776846b74ab8ca7110d1b8a341"
+  },
+  "data/raw/wikidata/titles-0a6628d9e79a988d.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-0a6628d9e79a988d",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:36:14Z",
+   "bytes": 5370,
+   "sha256": "89a751ac4acb69a0c6b2b337a8142734c357e497bd2b124f2256a0d5afdca502"
+  },
+  "data/raw/wikidata/titles-0d95eae715973cdc.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-0d95eae715973cdc",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:36:34Z",
+   "bytes": 5472,
+   "sha256": "6287753ccb276e1cbc6d565e8d9c2403e1aff02df09859be39abcdd40f20470a"
+  },
+  "data/raw/wikidata/titles-0ea2a6ec38286316.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-0ea2a6ec38286316",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:45:53Z",
+   "bytes": 6158,
+   "sha256": "97165a59fb8838bd140b955c0a2173d55671b2e7fde176465d30abaca88bddd9"
+  },
+  "data/raw/wikidata/titles-10b1469837c3452f.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-10b1469837c3452f",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:30:55Z",
+   "bytes": 5136,
+   "sha256": "bb6a466ef93b11aefe3c238490506268770c27391f4c28515b6119475a387349"
+  },
+  "data/raw/wikidata/titles-13cfc34a2c268826.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-13cfc34a2c268826",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:43:10Z",
+   "bytes": 5351,
+   "sha256": "f11d26bbb3b790f978034a91115bae728d8970570d2232c30e8ea31c8cde560f"
+  },
+  "data/raw/wikidata/titles-17cd2a7739c24d31.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-17cd2a7739c24d31",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:42:15Z",
+   "bytes": 5451,
+   "sha256": "5a4b8a420e6f321ccb97ced487d2769a62f2b4eb9cca846c9d11133855dfbc80"
+  },
+  "data/raw/wikidata/titles-1bf2ea5f61a2c538.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-1bf2ea5f61a2c538",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:39:39Z",
+   "bytes": 5152,
+   "sha256": "07bb7b45c2edc4d199c87232367e873512407be35f8c2cdd7a96955b362c8875"
+  },
+  "data/raw/wikidata/titles-1c96f1923eed41af.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-1c96f1923eed41af",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:37:29Z",
+   "bytes": 5121,
+   "sha256": "3d047fee1bae2670a8765cdbfc07a1ac477dcde28dee9b38a33665203f1be053"
+  },
+  "data/raw/wikidata/titles-1d6dfe470ee0f0cb.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-1d6dfe470ee0f0cb",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:44:24Z",
+   "bytes": 5247,
+   "sha256": "f0e7a9a6d1b90460d1ee09df9425ef3e8494b54be0e1cb4c87e284d6c0a61c6d"
+  },
+  "data/raw/wikidata/titles-1dfd548e5777d25b.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-1dfd548e5777d25b",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:32:23Z",
+   "bytes": 5297,
+   "sha256": "6e4f6b3c7c1abe6e72e16d2ec65cac4157a912d78542ef784b85768b6c830ae2"
+  },
+  "data/raw/wikidata/titles-23cd28c5b86efc6d.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-23cd28c5b86efc6d",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:35:40Z",
+   "bytes": 5268,
+   "sha256": "7175a0351b55443134e0b399b1543eb5c50a751f38db921aa276e02979a7c4cc"
+  },
+  "data/raw/wikidata/titles-24bdcf9ab14147c9.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-24bdcf9ab14147c9",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:38:03Z",
+   "bytes": 5331,
+   "sha256": "3450ffe44e05a5045240be268df4c2ee41033d7bfd5d3ef61baf4b1983c132c3"
+  },
+  "data/raw/wikidata/titles-2a02979c308f77aa.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-2a02979c308f77aa",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:41:07Z",
+   "bytes": 4959,
+   "sha256": "4be6dea4fa692dabd967ac5f6dcb82f9b5a97a53072cb3fc4b627e5bd490754d"
+  },
+  "data/raw/wikidata/titles-2aa49f489395288a.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-2aa49f489395288a",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:36:21Z",
+   "bytes": 5965,
+   "sha256": "086878c3614d33a7b05419946798c6daa9e605e0ddbf623dd6276d2bfe430e8c"
+  },
+  "data/raw/wikidata/titles-2d803a4088e3006a.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-2d803a4088e3006a",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:31:15Z",
+   "bytes": 5125,
+   "sha256": "1aa7a8077d815b20f798d5758d44199e903a1afba7b09dabc37c40a87e5290b3"
+  },
+  "data/raw/wikidata/titles-2da65aaabbcfefa4.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-2da65aaabbcfefa4",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:31:28Z",
+   "bytes": 5033,
+   "sha256": "ca639843666816b5d6f702b4fd5813f8d96669692f8f36e14c3e114fad423319"
+  },
+  "data/raw/wikidata/titles-2dad4967d151bad1.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-2dad4967d151bad1",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:32:16Z",
+   "bytes": 4891,
+   "sha256": "21adc096b445780233173d4d3f57896fda05dc2596ec477f6523618dcc2fc4ec"
+  },
+  "data/raw/wikidata/titles-2e7be7b5b4527ae2.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-2e7be7b5b4527ae2",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:41:41Z",
+   "bytes": 5253,
+   "sha256": "80334cb7ca81c4e6a4e98ae0de4062a3692600c052826a621a21360c185c0231"
+  },
+  "data/raw/wikidata/titles-2fcaeecb09148b9a.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-2fcaeecb09148b9a",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:44:04Z",
+   "bytes": 5341,
+   "sha256": "9a5fc2b9984daa6979aed19feeea573aef08159eac439e62e92230a7f4f005d0"
+  },
+  "data/raw/wikidata/titles-362af34884ac337b.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-362af34884ac337b",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:32:43Z",
+   "bytes": 5387,
+   "sha256": "94e8a38255bacaefbd44b61c7dda59a694060de85f443c822b241df2463444fe"
+  },
+  "data/raw/wikidata/titles-36bdfa88bdb2974a.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-36bdfa88bdb2974a",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:37:15Z",
+   "bytes": 5741,
+   "sha256": "c71e9ff40833d2ea7ca2b657c4f356f828d123499da305c1679ca6659c5e3990"
+  },
+  "data/raw/wikidata/titles-397026b859aae5d2.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-397026b859aae5d2",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:43:03Z",
+   "bytes": 5291,
+   "sha256": "1636557f8d9a33aa8d912f097eee3ddfb492bf89454f1e584947be65287ef8a9"
+  },
+  "data/raw/wikidata/titles-3972f810647a1d24.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-3972f810647a1d24",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:44:11Z",
+   "bytes": 5414,
+   "sha256": "275a5113edb7aef8d8a0b4bce77c3d0fc7ecf0b20a31790be8dc0c138fe86dd6"
+  },
+  "data/raw/wikidata/titles-3973bd0ab5dcc596.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-3973bd0ab5dcc596",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:37:08Z",
+   "bytes": 5041,
+   "sha256": "56a8eb24caec39721b896f8f0653439d1df04ae15b37b939c1784bce9c3753a7"
+  },
+  "data/raw/wikidata/titles-3c123f51ceac580a.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-3c123f51ceac580a",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:34:32Z",
+   "bytes": 5186,
+   "sha256": "9c05c30d2b06a3a3672458392bc0b9aa8bbfc03bb8b6beec8a8c1641411e2bbf"
+  },
+  "data/raw/wikidata/titles-3c72c333020b0251.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-3c72c333020b0251",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:44:45Z",
+   "bytes": 5117,
+   "sha256": "52e3d2e3503d5fd69f079f43703ce8999d4b57104217108981868b4753a5fbea"
+  },
+  "data/raw/wikidata/titles-3f340661628d2d9c.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-3f340661628d2d9c",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:31:01Z",
+   "bytes": 5166,
+   "sha256": "d9905922db9cb4af0b4604435feed89344eddeb48652625f4ec961b9e9c5dbb2"
+  },
+  "data/raw/wikidata/titles-4035fb4d11fe5dc0.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-4035fb4d11fe5dc0",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:42:42Z",
+   "bytes": 5304,
+   "sha256": "ea2948b7ab5df9b812a9174592dcd259834c0890a37108ede5a1753603dff143"
+  },
+  "data/raw/wikidata/titles-443b1092261edd89.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-443b1092261edd89",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:44:31Z",
+   "bytes": 5607,
+   "sha256": "1c4df7efdf5c5f384b25b0adaa253e5df794e278d6aab5f38221f22ddb4a2045"
+  },
+  "data/raw/wikidata/titles-44ddd6701c2a0e01.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-44ddd6701c2a0e01",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:44:17Z",
+   "bytes": 5187,
+   "sha256": "587051a190816b33b5c27f645a4152001ba42bd91ea1cc96ad6dc87edc81c947"
+  },
+  "data/raw/wikidata/titles-454043aab2646fc2.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-454043aab2646fc2",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:33:10Z",
+   "bytes": 5578,
+   "sha256": "c0028281b1b3c38742f4cb363cff1bf3a7bd7751f6d01ccc9338ca654b98f8b3"
+  },
+  "data/raw/wikidata/titles-48411d62055376e0.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-48411d62055376e0",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:41:21Z",
+   "bytes": 5647,
+   "sha256": "e6bf1196376ecd2a5dd74e135e4eff2fb206c180f60e4e1c473f13f4417bb569"
+  },
+  "data/raw/wikidata/titles-4ad27711cfc8096a.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-4ad27711cfc8096a",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:39:46Z",
+   "bytes": 5151,
+   "sha256": "6a85d04870e7189e248491954ffef2213b21467c6fc1c280a8af6e1a54e23313"
+  },
+  "data/raw/wikidata/titles-4addbe2e26ae3863.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-4addbe2e26ae3863",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:42:08Z",
+   "bytes": 5072,
+   "sha256": "713fb7f06b9c5d38022763d72c0d74d10af10765c99cd0b7d4f4993831444fb1"
+  },
+  "data/raw/wikidata/titles-4e76e42c75a3d07e.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-4e76e42c75a3d07e",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:38:37Z",
+   "bytes": 4909,
+   "sha256": "bf93e9bbda435f43d282ac1cda2bfd4b615c89f436b92161a8369853f3c17ee1"
+  },
+  "data/raw/wikidata/titles-4fd42bfc67da80ae.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-4fd42bfc67da80ae",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:45:59Z",
+   "bytes": 5725,
+   "sha256": "ae0e8fb9932cb85bf585ee98a1d05911ebfdcbe57915dcb89caeef93496bd488"
+  },
+  "data/raw/wikidata/titles-50d6c2a15243ad43.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-50d6c2a15243ad43",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:43:43Z",
+   "bytes": 6442,
+   "sha256": "f68ba12da1e45def65ed74586fba05336234306414124bd9948218103977dd9a"
+  },
+  "data/raw/wikidata/titles-537c3bdd37ed2561.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-537c3bdd37ed2561",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:40:26Z",
+   "bytes": 5457,
+   "sha256": "78fdf84d558133b1d00feb1a0be2d76f678aca48c9bb1f4e2d1db09d8a561c18"
+  },
+  "data/raw/wikidata/titles-542556d04c33e9ce.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-542556d04c33e9ce",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:38:58Z",
+   "bytes": 5439,
+   "sha256": "7c7fc25fe53f1a0976d0b6dc01cb79f950bcb8132859ba8c37540a4676884fec"
+  },
+  "data/raw/wikidata/titles-56419d62b957b7d1.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-56419d62b957b7d1",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:33:51Z",
+   "bytes": 5360,
+   "sha256": "039632dd7764150feddb7dac03bebc6a50602a5a6c1871b489f19479f4b28ff0"
+  },
+  "data/raw/wikidata/titles-5a0f6b8a233b3011.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-5a0f6b8a233b3011",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:42:36Z",
+   "bytes": 5292,
+   "sha256": "6eb920967fc29c3eca1f8bcf95ad72eed10a1180160dd7b2864a6c1dc99bbf3a"
+  },
+  "data/raw/wikidata/titles-5aaa37a60e481272.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-5aaa37a60e481272",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:38:51Z",
+   "bytes": 5302,
+   "sha256": "99f6e717fa9d3a1b6c3a6767c945c1521dca5ed0aeaa47acf83c84731955d0a9"
+  },
+  "data/raw/wikidata/titles-5b0d72a04d55c7b1.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-5b0d72a04d55c7b1",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:40:20Z",
+   "bytes": 5535,
+   "sha256": "079552c8e9ecda6ccfe915623cca3c3091827d86073e0024c7ba325c7d3a6212"
+  },
+  "data/raw/wikidata/titles-5ffcf91b426202f7.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-5ffcf91b426202f7",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:41:48Z",
+   "bytes": 5287,
+   "sha256": "fcf20094bbabd602f6f0c09298ca787ab5c2d3d6fdcdc09170224aa207c7e5cf"
+  },
+  "data/raw/wikidata/titles-6054b5c185eda744.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-6054b5c185eda744",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:43:23Z",
+   "bytes": 4902,
+   "sha256": "3ecf64b5921518bf40893677ddcd3723955356308d27e7a1ce7aebb86a026274"
+  },
+  "data/raw/wikidata/titles-60c67521cd6acd0f.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-60c67521cd6acd0f",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:36:41Z",
+   "bytes": 5125,
+   "sha256": "2f61c7d74d63a8b1b41118601faa24e82300672b07725a038f475561a9afac5a"
+  },
+  "data/raw/wikidata/titles-615710679eaa0f23.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-615710679eaa0f23",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:35:33Z",
+   "bytes": 5105,
+   "sha256": "7aa7ad8e9a9eaac14424ed2fb3034468b273bf9415da0e7db9c261022f5c98e0"
+  },
+  "data/raw/wikidata/titles-6475e591e44e68d7.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-6475e591e44e68d7",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:45:12Z",
+   "bytes": 4814,
+   "sha256": "d2102c49c53b11db8569b1d57a502b3f2894edb7dc49d407ea3dfe20a71e62aa"
+  },
+  "data/raw/wikidata/titles-6492616c4e4666a4.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-6492616c4e4666a4",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:35:19Z",
+   "bytes": 5155,
+   "sha256": "9db4f6b26ca5a1f2e30404ecff5b376edddc1c4377bafbf60f8b950770311765"
+  },
+  "data/raw/wikidata/titles-64f0d1efe6cb49a0.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-64f0d1efe6cb49a0",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:38:10Z",
+   "bytes": 5054,
+   "sha256": "309809798c34fd78045c23b7a18dc3f4ed2cbdeea26b5bf163d93a54e3e0e227"
+  },
+  "data/raw/wikidata/titles-66399091c180ea77.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-66399091c180ea77",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:31:08Z",
+   "bytes": 5294,
+   "sha256": "71a572fca929824366586d4200990489b231c9e3d64ff4fa5293fe074cf83b67"
+  },
+  "data/raw/wikidata/titles-668d739b55f62252.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-668d739b55f62252",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:31:49Z",
+   "bytes": 5314,
+   "sha256": "4b31adfb78faecc9f24be686c439ac482f1101bea0115bccbc16651cdef5933e"
+  },
+  "data/raw/wikidata/titles-66f68c1586f3ea6f.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-66f68c1586f3ea6f",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:33:37Z",
+   "bytes": 5045,
+   "sha256": "28260b87caec909d36f85a35d1851a07affc14307bd079c45d55f81cd13f2290"
+  },
+  "data/raw/wikidata/titles-6c62150ee95a59b6.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-6c62150ee95a59b6",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:34:11Z",
+   "bytes": 5097,
+   "sha256": "3d9811fbb5146c69120360eaeab39dcd2f3c75ab41ada972a1cc933ed6760bc5"
+  },
+  "data/raw/wikidata/titles-6fd669a959c7da5a.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-6fd669a959c7da5a",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:41:55Z",
+   "bytes": 5129,
+   "sha256": "0b2a7bef533177c6a07335daa32d6ee0921c74633a30488ddbc3696727b9efc2"
+  },
+  "data/raw/wikidata/titles-71c718e7136ddf04.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-71c718e7136ddf04",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:32:36Z",
+   "bytes": 5102,
+   "sha256": "43ba211e6487a530642d91b1d73c4846b93e8cb5439eb2347c96455c1e16fa0a"
+  },
+  "data/raw/wikidata/titles-746b91ea3082de13.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-746b91ea3082de13",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:33:31Z",
+   "bytes": 5222,
+   "sha256": "06775fded1126be65d3dd54eba86adea5decbd774b42bfe05acf0953203b1855"
+  },
+  "data/raw/wikidata/titles-74c3fd379f67081d.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-74c3fd379f67081d",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:43:57Z",
+   "bytes": 5257,
+   "sha256": "f39c77ab879654fb0127e102d6d629b6c3db5dd6aa91e34cd43e2a28e8e3bbbd"
+  },
+  "data/raw/wikidata/titles-77ab7817969d9015.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-77ab7817969d9015",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:38:24Z",
+   "bytes": 5499,
+   "sha256": "a81dd62d92e88651a9132ffd3d715e617148e973b8ae8a34d02431c7a9efeb1b"
+  },
+  "data/raw/wikidata/titles-7d0ee12172378987.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-7d0ee12172378987",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:35:53Z",
+   "bytes": 5563,
+   "sha256": "89cb6d1b900670caefe70e2eed51d74dd98cb421f95ebef20ed46f14870e7960"
+  },
+  "data/raw/wikidata/titles-7de5d5e50f0290d0.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-7de5d5e50f0290d0",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:41:01Z",
+   "bytes": 5321,
+   "sha256": "80a625aa399fc7120b5de7fad807ec1459dea0c5211b53c635fd9d20eca645e7"
+  },
+  "data/raw/wikidata/titles-7e18a6f0f07417f7.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-7e18a6f0f07417f7",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:43:30Z",
+   "bytes": 5220,
+   "sha256": "6fc2b826c2a3bfb070f0b1f8342ace054b7aa5174d2864a15fc45af5ef4c5a0f"
+  },
+  "data/raw/wikidata/titles-81d0354590110cad.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-81d0354590110cad",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:31:35Z",
+   "bytes": 5306,
+   "sha256": "3d863c19834b50487d33efef9e6090dcfc39269073ceb62ee19a3ee66a7aafde"
+  },
+  "data/raw/wikidata/titles-826b81cbc32ab274.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-826b81cbc32ab274",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:45:39Z",
+   "bytes": 5578,
+   "sha256": "f3a3fb047edda655c8c4e2b55de3d2888ac9f854d08a15331fe6f449f2176b16"
+  },
+  "data/raw/wikidata/titles-83c6d25a03bac601.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-83c6d25a03bac601",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:41:14Z",
+   "bytes": 5169,
+   "sha256": "563489f8923e30e531310d3faec2131298afa216ef224917083ac7fedb8fd090"
+  },
+  "data/raw/wikidata/titles-8607c8f18b698678.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-8607c8f18b698678",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:34:39Z",
+   "bytes": 5253,
+   "sha256": "9b27afb64f3b43ce318806b30f62f05d7ae04d0b3a99bcf4d0fa9cc031ef22a6"
+  },
+  "data/raw/wikidata/titles-86623ed9b17c1f2c.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-86623ed9b17c1f2c",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:44:38Z",
+   "bytes": 5420,
+   "sha256": "4b2fd13c18fe6a402ae7ea8ac71494f0f54bc44ef4c4d10a6a3e8a712f16bfad"
+  },
+  "data/raw/wikidata/titles-88c7c7517ad13c80.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-88c7c7517ad13c80",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:39:11Z",
+   "bytes": 5037,
+   "sha256": "da203a2c222e7fb1c2f9112dde3d277286a774a25e7d700e8c47017428ccccea"
+  },
+  "data/raw/wikidata/titles-8b56009b28800cfa.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-8b56009b28800cfa",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:34:04Z",
+   "bytes": 4984,
+   "sha256": "a4ac49c4a061f07fa76aae5c4d150ee08044af75bff00bd7ead6c2b1a9d8129d"
+  },
+  "data/raw/wikidata/titles-8c2aa72770571c7c.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-8c2aa72770571c7c",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:34:45Z",
+   "bytes": 5261,
+   "sha256": "f2421c0f9fa91e105b4029bf3a9880b28a8f3b9c31383ebc939cc4fd52ebfbf9"
+  },
+  "data/raw/wikidata/titles-8c6521a4415f7b02.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-8c6521a4415f7b02",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:33:24Z",
+   "bytes": 5186,
+   "sha256": "f7cb7e92e2f84a3863d2a1e347a547770708d594c661713ec6ceb990f60feefe"
+  },
+  "data/raw/wikidata/titles-8e1277f02d686f92.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-8e1277f02d686f92",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:32:57Z",
+   "bytes": 5179,
+   "sha256": "aa8ba0440e5d4d4be5ebb0c84c13fa3941581978cd7e63999337c3b8f593dfdc"
+  },
+  "data/raw/wikidata/titles-8e67a65df4dd81ab.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-8e67a65df4dd81ab",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:35:47Z",
+   "bytes": 5582,
+   "sha256": "6e71832da5218825a2bc7ae28ffe02613c0152bb5e777b16189bbe724776b98e"
+  },
+  "data/raw/wikidata/titles-8fbdd7c44909cb93.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-8fbdd7c44909cb93",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:39:59Z",
+   "bytes": 5266,
+   "sha256": "214d45800a4d31dc34f94d5a856c7293cbff5108f6bee1b6a87312a82853c2ea"
+  },
+  "data/raw/wikidata/titles-97a4f4b376e06c25.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-97a4f4b376e06c25",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:39:05Z",
+   "bytes": 5324,
+   "sha256": "d3d26b72b6b20a54f0c466f73e001e4ea663d7663615db718b8d8da9f030c6da"
+  },
+  "data/raw/wikidata/titles-97b558210c660a44.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-97b558210c660a44",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:44:51Z",
+   "bytes": 5352,
+   "sha256": "f3b9b06919fa625bbd52d86483b1cb5be260c88b02fc8aa7bb8f9c372b95e902"
+  },
+  "data/raw/wikidata/titles-9834525c297edf01.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-9834525c297edf01",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:35:26Z",
+   "bytes": 4823,
+   "sha256": "d894dd73dbb1f493d9f1ad5a529c66fbf43f2e695832fc3aea02fad3d1b26719"
+  },
+  "data/raw/wikidata/titles-99890d46c8c09996.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-99890d46c8c09996",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:36:00Z",
+   "bytes": 5017,
+   "sha256": "8e1dc89968af538e3c8208d352917a7bf64b5ad0b8529365ee9c5ae89b4bf275"
+  },
+  "data/raw/wikidata/titles-9b875760728fb169.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-9b875760728fb169",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:38:17Z",
+   "bytes": 5365,
+   "sha256": "b09c40e76f2d66ec06709810e97265bc3941676cc1b880a4f4a1703fbde21ee1"
+  },
+  "data/raw/wikidata/titles-a175af0ddef40207.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-a175af0ddef40207",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:45:19Z",
+   "bytes": 5422,
+   "sha256": "4a8403c4a477fcad2d4cd6bc6c84716897c559c4cf8f52b2969eb3163163d0fc"
+  },
+  "data/raw/wikidata/titles-a1d3f1e3597bdf4f.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-a1d3f1e3597bdf4f",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:37:22Z",
+   "bytes": 4915,
+   "sha256": "cc56d4cf8743453f80982f0df67cdc7958d5c760461276c11f93d3f60f07db06"
+  },
+  "data/raw/wikidata/titles-a3724862dc637ac4.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-a3724862dc637ac4",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:33:03Z",
+   "bytes": 5260,
+   "sha256": "073201ae28648a10e39f5ab80d553adc0540ba42ecb69cbaa33d3d846a4837fb"
+  },
+  "data/raw/wikidata/titles-ab08895716ba708e.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-ab08895716ba708e",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:32:09Z",
+   "bytes": 5418,
+   "sha256": "845aed67a8524d747de5d959fb1a9072f919a0032553a95c843978926f80b66e"
+  },
+  "data/raw/wikidata/titles-ada31b2731dcf611.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-ada31b2731dcf611",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:37:01Z",
+   "bytes": 5750,
+   "sha256": "1aeaaeec166fd4a4d932f112e992a20a752c6a8cdf400e9cb84d826ee024cd8a"
+  },
+  "data/raw/wikidata/titles-ae579230211bb5ca.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-ae579230211bb5ca",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:34:25Z",
+   "bytes": 5066,
+   "sha256": "136d174a6a7a26c2c79e9f836815790459a31637457e87b739497b394b1a3370"
+  },
+  "data/raw/wikidata/titles-aef78af57ef853ba.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-aef78af57ef853ba",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:42:29Z",
+   "bytes": 5187,
+   "sha256": "d90055c4aca4d60fa3c8220a9f90170da80db0c15955630b7c8bef6d080e72d9"
+  },
+  "data/raw/wikidata/titles-af29d34b8dd9fefc.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-af29d34b8dd9fefc",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:41:28Z",
+   "bytes": 5458,
+   "sha256": "d147ea869526bd2748f838cd4613a8014d6337bd8477f86688b4faee52f4b396"
+  },
+  "data/raw/wikidata/titles-af9158391ae3c618.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-af9158391ae3c618",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:31:42Z",
+   "bytes": 5327,
+   "sha256": "97327e48911350b7fac384535b76de04a139c05c6237e4f2b4846e4be95cdf3c"
+  },
+  "data/raw/wikidata/titles-afd44778e9c8341f.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-afd44778e9c8341f",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:43:50Z",
+   "bytes": 5286,
+   "sha256": "fae3270070d54cd411b33f366fd28a2513009eb84b39eed2c85ed6ca4ee49fbe"
+  },
+  "data/raw/wikidata/titles-b1b67c1fcea5e66b.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-b1b67c1fcea5e66b",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:36:55Z",
+   "bytes": 5087,
+   "sha256": "c686bbc72cb1898ce2db8e1c176d821e8d6a55a647a148981be5ac68ef31c473"
+  },
+  "data/raw/wikidata/titles-bb13f6542f70a5da.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-bb13f6542f70a5da",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:40:06Z",
+   "bytes": 5320,
+   "sha256": "fc98ce401ade4caafee9f5bf974137d4efa44ad2333c3b0148986089e76e5e4a"
+  },
+  "data/raw/wikidata/titles-bb6fc9df0a69dd1a.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-bb6fc9df0a69dd1a",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:33:17Z",
+   "bytes": 5258,
+   "sha256": "f3daf3d0ed14b49d72b91652a31daff8c7f6d1e353c6afcd0f1b6bd70bb74ade"
+  },
+  "data/raw/wikidata/titles-bc6dac5acdda07bf.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-bc6dac5acdda07bf",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:45:05Z",
+   "bytes": 4935,
+   "sha256": "5fb8b3c6454b6e285b8024ad880ed4de446c1390308c4b0fe145753eb7f26699"
+  },
+  "data/raw/wikidata/titles-c0da4b98e3933246.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-c0da4b98e3933246",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:33:58Z",
+   "bytes": 4999,
+   "sha256": "067ba3304caa13141c43af64871c514785609cf1f523cf1de7c9fa822d8d6131"
+  },
+  "data/raw/wikidata/titles-c1daf276d4ef5cf0.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-c1daf276d4ef5cf0",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:32:50Z",
+   "bytes": 5513,
+   "sha256": "bad20226b055ca79b0c1f25da94756c9e97929bd1baace10fa3e449e57f525f6"
+  },
+  "data/raw/wikidata/titles-c3c99491d4829c49.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-c3c99491d4829c49",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:44:58Z",
+   "bytes": 5008,
+   "sha256": "e4f329d182e04b1155aa3aad4163625dc5afd5eaea5facc73834bd50b64797b8"
+  },
+  "data/raw/wikidata/titles-c8f380427db48cc4.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-c8f380427db48cc4",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:32:29Z",
+   "bytes": 4983,
+   "sha256": "57d0235e87591ecc58fe8ab6f902c31d618a23c937b9c8d886de9136b7d07e4d"
+  },
+  "data/raw/wikidata/titles-c97f20897b038aa0.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-c97f20897b038aa0",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:42:22Z",
+   "bytes": 5278,
+   "sha256": "40aa5a5ebb80adfe35840aca8d1842b6430902afa89538fee5518a06e77ddf35"
+  },
+  "data/raw/wikidata/titles-cb5e4b3c75e47979.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-cb5e4b3c75e47979",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:33:44Z",
+   "bytes": 5118,
+   "sha256": "daa5168967377c5a37f4455a72da86508ece0001e9bf053f1d4f94bad7ae6671"
+  },
+  "data/raw/wikidata/titles-cd45d24da596b03d.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-cd45d24da596b03d",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:37:42Z",
+   "bytes": 5116,
+   "sha256": "82edc92b1e6ada0f347ededa233262ef26d01a86d72ae5fd602639aba00f7426"
+  },
+  "data/raw/wikidata/titles-ce31c58542988df2.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-ce31c58542988df2",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:40:33Z",
+   "bytes": 5136,
+   "sha256": "a5ea451fee051e244ab8c3e4baac746e0eb546b002b725fc01e86764aa52c299"
+  },
+  "data/raw/wikidata/titles-cf90510ef22e4c9b.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-cf90510ef22e4c9b",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:34:59Z",
+   "bytes": 5216,
+   "sha256": "c879f53c13934b0e581fcd0579f47795d14df4c151a23ab47c7da984f75a1056"
+  },
+  "data/raw/wikidata/titles-cfdf15d6197c5dfe.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-cfdf15d6197c5dfe",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:36:07Z",
+   "bytes": 5416,
+   "sha256": "ccf35f5969a973a5fffbfc4c585835da9af0928a1cdd18ba08419e00e296b229"
+  },
+  "data/raw/wikidata/titles-d4dc62bc1ec9351d.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-d4dc62bc1ec9351d",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:45:25Z",
+   "bytes": 5338,
+   "sha256": "c72685d90519f8a3102a200c62653f78d7266296872b15b2407c91e70d5cf639"
+  },
+  "data/raw/wikidata/titles-d84b7e89f4045b29.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-d84b7e89f4045b29",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:39:52Z",
+   "bytes": 5211,
+   "sha256": "66f344d514b7a96ad8f6a51a97abd57801b5b7d756cfcb1435faf86f8bbb2b6c"
+  },
+  "data/raw/wikidata/titles-d8d526b9e36fc997.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-d8d526b9e36fc997",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:39:32Z",
+   "bytes": 5272,
+   "sha256": "d5bb0cf6cb9f59648b191ba3580996dfcf1671c755b84709187ff1f186574953"
+  },
+  "data/raw/wikidata/titles-dae56b50ca293391.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-dae56b50ca293391",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:35:12Z",
+   "bytes": 5226,
+   "sha256": "77785a4d30611eaa7718f2ee6824f2fdcfe9af11e557fb67d7f622872a07aea6"
+  },
+  "data/raw/wikidata/titles-db3535362ea7acd3.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-db3535362ea7acd3",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:40:54Z",
+   "bytes": 5372,
+   "sha256": "8551394b5ff5fa8f05cf65da027bf2a6cee9cb2ac7538e82095afd5dd868c8ed"
+  },
+  "data/raw/wikidata/titles-e13c7c110e1095cb.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-e13c7c110e1095cb",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:37:50Z",
+   "bytes": 5131,
+   "sha256": "a3f34db6a35a304260ff61e06041bbcf4471572840b7b060d6da72a21f305d89"
+  },
+  "data/raw/wikidata/titles-e275a2c1d73c74d3.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-e275a2c1d73c74d3",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:38:44Z",
+   "bytes": 5293,
+   "sha256": "95f8b257fb0a47733f8562c8ceaea1f1b52bfdbdf5de9687f0760acd26e41c4d"
+  },
+  "data/raw/wikidata/titles-e2b6ffe5ae635ba8.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-e2b6ffe5ae635ba8",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:40:13Z",
+   "bytes": 5356,
+   "sha256": "2560c1f76a6acf175c1f129a7dbc65b6014fa1143da226b1dc1160aef3491aa7"
+  },
+  "data/raw/wikidata/titles-e372a2ca8ae88544.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-e372a2ca8ae88544",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:45:46Z",
+   "bytes": 5739,
+   "sha256": "63c8efa0c212d04827e102ccc35ebca7fc457254e2a8c690d32452ccdad1a660"
+  },
+  "data/raw/wikidata/titles-e38fbec0b6a46ac1.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-e38fbec0b6a46ac1",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:39:25Z",
+   "bytes": 7096,
+   "sha256": "cc2677fa276936a00bf6a4abd3c2a01757077cd2bd9db64b1376456ceb59594e"
+  },
+  "data/raw/wikidata/titles-e3fabf62e8143541.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-e3fabf62e8143541",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:32:02Z",
+   "bytes": 4791,
+   "sha256": "9ef3fd61514934f8d278d6f535f7b8bdcf62390f480c4f94eca1e0f0b0cdff33"
+  },
+  "data/raw/wikidata/titles-e53509768872cac2.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-e53509768872cac2",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:36:27Z",
+   "bytes": 6471,
+   "sha256": "904c99f1e27e0a94d73324864bbedaf36ca02f46fb588afe9b34e97cc964dfcc"
+  },
+  "data/raw/wikidata/titles-e5cfa63b559d10be.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-e5cfa63b559d10be",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:37:35Z",
+   "bytes": 5660,
+   "sha256": "bc4df212ddf9ecf6265b2c57bf3b9f18890c819bda76395216a57102964a7d93"
+  },
+  "data/raw/wikidata/titles-e74e5039b41665b3.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-e74e5039b41665b3",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:34:18Z",
+   "bytes": 5334,
+   "sha256": "31c8585783845104fecf8ccfc4d7458111abd1b68df6a95629515633703ddb9f"
+  },
+  "data/raw/wikidata/titles-eb752efced56c1ec.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-eb752efced56c1ec",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:45:32Z",
+   "bytes": 4981,
+   "sha256": "92e9a017c823aeef2ebbb01a4ee39530d136755705b254ac066cd214818a171d"
+  },
+  "data/raw/wikidata/titles-ec4cb7f0ff177982.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-ec4cb7f0ff177982",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:37:57Z",
+   "bytes": 5701,
+   "sha256": "989ed9562ae152370e8cf46cc85fd70009d7658a80beb9e6050bc5ce5efc833d"
+  },
+  "data/raw/wikidata/titles-ec81c69a51085ffd.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-ec81c69a51085ffd",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:31:22Z",
+   "bytes": 5351,
+   "sha256": "855189d74e097ea9e920ce6c111fbb5a8231a4c9714ff1ac47bc47a548f3a715"
+  },
+  "data/raw/wikidata/titles-ef4f3cc4d4edf03c.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-ef4f3cc4d4edf03c",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:43:16Z",
+   "bytes": 5174,
+   "sha256": "154ffc59e8b7628aaaa1170b110ec239eb9abebee51172303eb3510d26fd356d"
+  },
+  "data/raw/wikidata/titles-efcedb6bee1d73ee.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-efcedb6bee1d73ee",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:42:49Z",
+   "bytes": 5133,
+   "sha256": "33488006aa725c75ed9a56b4d4597cf62aaa22457dc92642967c9e80d0224130"
+  },
+  "data/raw/wikidata/titles-f0619dcfc412f783.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-f0619dcfc412f783",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:36:48Z",
+   "bytes": 5076,
+   "sha256": "7834bde4f8e239320326c7c4baa809e651c96aff3d49de2e967a8dd6f1f4c659"
+  },
+  "data/raw/wikidata/titles-f33dbb2856277d75.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-f33dbb2856277d75",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:39:18Z",
+   "bytes": 5476,
+   "sha256": "5bacfd7a8fb30b257cb85d7314f275c4e744bf2820eb6ce27d6bf3a8e1574d1a"
+  },
+  "data/raw/wikidata/titles-f3a98245eb7910a5.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-f3a98245eb7910a5",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:43:37Z",
+   "bytes": 6224,
+   "sha256": "b1194e9f7cb20ef12bf94681b62245c7b41dd6c5e6ce120c4156b85a70f22fbd"
+  },
+  "data/raw/wikidata/titles-f52555d2e432880e.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-f52555d2e432880e",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:38:31Z",
+   "bytes": 5223,
+   "sha256": "a1f0d009bbd570ac57e8c2a2397a2a32846df29e0a805694bd1bcdd3dabfbc64"
+  },
+  "data/raw/wikidata/titles-f6e99f8e96bf671c.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-f6e99f8e96bf671c",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:35:06Z",
+   "bytes": 5202,
+   "sha256": "c0e6acd4fa470b4404e5ff6d9668665f85352cc7be313976cf9bf45b6b5b6d0c"
+  },
+  "data/raw/wikidata/titles-f95dc60fdd1ac7e6.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-f95dc60fdd1ac7e6",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:42:02Z",
+   "bytes": 5315,
+   "sha256": "e9d225c98596d933d6b48b0e8af9c426b3e207ab56b4d6ad548540270bc10716"
+  },
+  "data/raw/wikidata/titles-fa5a78c7f91bbde0.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-fa5a78c7f91bbde0",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:40:40Z",
+   "bytes": 5424,
+   "sha256": "f19438aa0ca9ff863ef4de6187f7f52520d738853d438400a0ca25a254d112ab"
+  },
+  "data/raw/wikidata/titles-fafd81212b2a83d2.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-fafd81212b2a83d2",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:34:52Z",
+   "bytes": 4918,
+   "sha256": "2062c0219d34eeb4b69c174b1a47a6d7ec7071364074e81229e251c59f9c7be0"
+  },
+  "data/raw/wikidata/titles-fbd238bb3af2e453.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-fbd238bb3af2e453",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:42:56Z",
+   "bytes": 5208,
+   "sha256": "994f4a045f24dc4e39367e02e3cb9c44639c2ff399f4c6ce280fa954ec6085f7"
+  },
+  "data/raw/wikidata/titles-feb3c61b4fde00e8.json": {
+   "url": "https://en.wikipedia.org/w/api.php",
+   "version": "query titles-feb3c61b4fde00e8",
+   "licence": "CC BY-SA 4.0 (page metadata)",
+   "retrieved_utc": "2026-12-03T08:31:56Z",
+   "bytes": 5007,
+   "sha256": "8dde134f3fe330db0ae808a9162b685c73e139b10faf3c1d706a9fc2ecd5f9c0"
+  },
+  "data/raw/wikidata/uk-nations-78ba82ba5a53a9de.json": {
+   "url": "https://query.wikidata.org/sparql",
+   "version": "query uk-nations-78ba82ba5a53a9de",
+   "licence": "CC0 1.0",
+   "retrieved_utc": "2026-12-03T21:09:48Z",
+   "bytes": 13269,
+   "sha256": "05167f7d153b5dd2c7b39c81ddf5a72e37b7a38ad9c65a9fd5f246ac816c0ae0"
+  },
+  "data/raw/wikidata/uk-nations-80db3f8a2cd992c6.json": {
+   "url": "https://query.wikidata.org/sparql",
+   "version": "query uk-nations-80db3f8a2cd992c6",
+   "licence": "CC0 1.0",
+   "retrieved_utc": "2026-12-03T21:09:53Z",
+   "bytes": 11614,
+   "sha256": "37921011aabdbcdb94419b791f4b4e278446da492405cbdc75d02509688b30e5"
+  },
+  "data/raw/wikidata/uk-nations-9f8959ee5a84c1a3.json": {
+   "url": "https://query.wikidata.org/sparql",
+   "version": "query uk-nations-9f8959ee5a84c1a3",
+   "licence": "CC0 1.0",
+   "retrieved_utc": "2026-12-03T21:09:51Z",
+   "bytes": 13276,
+   "sha256": "61a8b2a6f76ed8fd3ed2821516934d88825964624bb4f0bf4dfb0b128db1337b"
+  },
+  "data/raw/wikipedia/1338648569.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1338648569",
+   "version": "List of Scottish football transfers summer 2025 @ 1338648569",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:16Z",
+   "bytes": 134956,
+   "sha256": "69116f9175bc7103aee83685a6eac4e4a6190013b64810f7053ab879ce0ffa4d"
+  },
+  "data/raw/wikipedia/1355280585.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1355280585",
+   "version": "List of Portuguese football transfers summer 2015 @ 1355280585",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:14Z",
+   "bytes": 106988,
+   "sha256": "fb0fdc94961f8617ae814ea9f998a8c63ea4650af4759bdf6b6609b2ef7691b0"
+  },
+  "data/raw/wikipedia/1355281009.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1355281009",
+   "version": "List of Portuguese football transfers summer 2016 @ 1355281009",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:14Z",
+   "bytes": 85683,
+   "sha256": "a68c5b97e59afabdbf9aad617a807f6e312900d7d958160ffaa8e3b3dd5705a8"
+  },
+  "data/raw/wikipedia/1355281646.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1355281646",
+   "version": "List of Portuguese football transfers summer 2017 @ 1355281646",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:14Z",
+   "bytes": 81681,
+   "sha256": "da241fb32809fe622a272b8494a7cc661989d8e49ac1e9534e1d70d7461e7578"
+  },
+  "data/raw/wikipedia/1355282019.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1355282019",
+   "version": "List of Portuguese football transfers summer 2021 @ 1355282019",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:15Z",
+   "bytes": 93228,
+   "sha256": "0202dac4a5e9d181ab603fb8b14a5433aab55de3ef57a589d403c51565125416"
+  },
+  "data/raw/wikipedia/1355283925.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1355283925",
+   "version": "List of Portuguese football transfers summer 2023 @ 1355283925",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:15Z",
+   "bytes": 89325,
+   "sha256": "5690678ab9b2fe186a17474c6d3416b30dd612172cbdcfedb9b0ef6628872e2b"
+  },
+  "data/raw/wikipedia/1355284103.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1355284103",
+   "version": "List of Portuguese football transfers summer 2025 @ 1355284103",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:15Z",
+   "bytes": 132800,
+   "sha256": "fa4419a7bd3c408363c0f564ed731e7b623a3a37d87823af49f0e010ad10346d"
+  },
+  "data/raw/wikipedia/1355802681.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1355802681",
+   "version": "List of Scottish football transfers summer 2017 @ 1355802681",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:14Z",
+   "bytes": 123604,
+   "sha256": "94bbab372bc9113f7df9a75ed07a6b75660c37f42e5a0ab5b03ce5fd6efb9c25"
+  },
+  "data/raw/wikipedia/1356642702.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1356642702",
+   "version": "List of Spanish football transfers summer 2017 @ 1356642702",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:14Z",
+   "bytes": 432871,
+   "sha256": "0c8889c147736887344bfccdddc5d2623be6394338112bc36e966bb2efa39421"
+  },
+  "data/raw/wikipedia/1356650272.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1356650272",
+   "version": "List of Spanish football transfers summer 2023 @ 1356650272",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:15Z",
+   "bytes": 113545,
+   "sha256": "161fb7cf1c1a59f25999d4f4eb1dee411895223dfc3e470a1757704493fcf6e8"
+  },
+  "data/raw/wikipedia/1356650912.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1356650912",
+   "version": "List of Spanish football transfers summer 2024 @ 1356650912",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:15Z",
+   "bytes": 145132,
+   "sha256": "11f0aaf682aa5eab6c2cdb40626766355e1a69605908a9357dfe94e0872e17fb"
+  },
+  "data/raw/wikipedia/1366618281.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1366618281",
+   "version": "List of Dutch football transfers summer 2025 @ 1366618281",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:16Z",
+   "bytes": 135313,
+   "sha256": "457f41fe31d94ef6c113047a73703d4025c7afee79b508202f058039c3a039f7"
+  },
+  "data/raw/wikipedia/1368991061.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1368991061",
+   "version": "List of Spanish football transfers summer 2021 @ 1368991061",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:15Z",
+   "bytes": 120508,
+   "sha256": "165a55b8acaebfe7b4082f9cdad279e4ad998115b7e22654476b9e0655b41416"
+  },
+  "data/raw/wikipedia/1371472201.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1371472201",
+   "version": "List of Scottish football transfers summer 2022 @ 1371472201",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:15Z",
+   "bytes": 106807,
+   "sha256": "7ca5b806221c4ebdd48ae4e7903d576b30853b75a4e55bc4233e4dff4208151d"
+  },
+  "data/raw/wikipedia/1371949092.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1371949092",
+   "version": "List of Scottish football transfers summer 2023 @ 1371949092",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:16Z",
+   "bytes": 120789,
+   "sha256": "9d54ac8330d9922bdf7969de77ba0066fa9183143fbe04a3d53aa3973f99e908"
+  },
+  "data/raw/wikipedia/1376286498.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1376286498",
+   "version": "List of Spanish football transfers summer 2020 @ 1376286498",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:15Z",
+   "bytes": 216333,
+   "sha256": "4a24e0b21c31e7376be8649820b785de6aec93e1b12c46fc80f27dc77a9a4243"
+  },
+  "data/raw/wikipedia/1376286509.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1376286509",
+   "version": "List of Spanish football transfers summer 2022 @ 1376286509",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:15Z",
+   "bytes": 263826,
+   "sha256": "1aec7e36ecb09502173592b3167de768e86ba6d76da91a77ecf8f5482f889ef2"
+  },
+  "data/raw/wikipedia/1377254086.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1377254086",
+   "version": "List of Portuguese football transfers summer 2022 @ 1377254086",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:15Z",
+   "bytes": 134505,
+   "sha256": "f7c4fb2b192c79b657a4cf65a8fd917618ffa00846a819117e31fe3b5d0d4efe"
+  },
+  "data/raw/wikipedia/1377867665.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1377867665",
+   "version": "List of Italian football transfers summer 2023 @ 1377867665",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:15Z",
+   "bytes": 228307,
+   "sha256": "499abc7c2bb9da037fa5f7cbff6275617521868320d6e2614c6f1159406ea111"
+  },
+  "data/raw/wikipedia/1377867804.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1377867804",
+   "version": "List of Italian football transfers summer 2022 @ 1377867804",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:15Z",
+   "bytes": 279330,
+   "sha256": "1e9d2132469e74c5700c1f9b731e0726ab0cd874aec53de91b5102749512c3ee"
+  },
+  "data/raw/wikipedia/1377868370.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1377868370",
+   "version": "List of Italian football transfers summer 2020 @ 1377868370",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:15Z",
+   "bytes": 293127,
+   "sha256": "f1566d55f05df4c62960f3cc67f6b2be0629471e143e6f2d1ba57e8e46864152"
+  },
+  "data/raw/wikipedia/1377868638.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1377868638",
+   "version": "List of Italian football transfers summer 2019 @ 1377868638",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:15Z",
+   "bytes": 317870,
+   "sha256": "b59ec213dea00187df95cddf04684264df8546b109daf7d62c15b26643f218ef"
+  },
+  "data/raw/wikipedia/1377869093.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1377869093",
+   "version": "List of Italian football transfers summer 2017 @ 1377869093",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:14Z",
+   "bytes": 356813,
+   "sha256": "c899a4d303170ed5d746ad8fcad103ad2eaca9ff408b9ff6ee48172511e2cb46"
+  },
+  "data/raw/wikipedia/1377869528.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1377869528",
+   "version": "List of Italian football transfers summer 2016 @ 1377869528",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:14Z",
+   "bytes": 404618,
+   "sha256": "73b42f4a121860bebb514bfd2c6dee6d7ad147a4648fea94f3340dccfbe27732"
+  },
+  "data/raw/wikipedia/1377869798.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1377869798",
+   "version": "List of Italian football transfers summer 2015 @ 1377869798",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:14Z",
+   "bytes": 362664,
+   "sha256": "0898d6551ebef92fc051e2e295d6ebae5b45a08861a6272f4699eb6e5ae8f841"
+  },
+  "data/raw/wikipedia/1378560355.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1378560355",
+   "version": "List of Spanish football transfers summer 2025 @ 1378560355",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:15Z",
+   "bytes": 168444,
+   "sha256": "72a5711131eedc6cbb151f720dd60f7a6fb1bc041a545f272e28622310ea6caa"
+  },
+  "data/raw/wikipedia/1381527805.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1381527805",
+   "version": "List of English football transfers summer 2021 @ 1381527805",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:15Z",
+   "bytes": 360794,
+   "sha256": "fad71e78bc2759a84f6054111c35967c77d382665edc4bbd6c77ea0ae8b4cedd"
+  },
+  "data/raw/wikipedia/1381529068.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1381529068",
+   "version": "List of English football transfers summer 2016 @ 1381529068",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:14Z",
+   "bytes": 145056,
+   "sha256": "59e0399a838942e72745e221fc5d83b1911b53fd886afd22d50eac5ce7224915"
+  },
+  "data/raw/wikipedia/1381529221.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1381529221",
+   "version": "List of English football transfers summer 2015 @ 1381529221",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:14Z",
+   "bytes": 143788,
+   "sha256": "5532e55b578335e52266681dd75986d728213ba04c64c14045f126a9ed19f80e"
+  },
+  "data/raw/wikipedia/1383112937.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1383112937",
+   "version": "List of Italian football transfers summer 2025 @ 1383112937",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:15Z",
+   "bytes": 261829,
+   "sha256": "6933af084b6a62a4dba4633b60a2ed939fb710a7b91eae29736e4081d4364ac0"
+  },
+  "data/raw/wikipedia/1384808867.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1384808867",
+   "version": "List of Spanish football transfers summer 2018 @ 1384808867",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:15Z",
+   "bytes": 277283,
+   "sha256": "e7b387dba45c3d0e468da160b0d1a02f7c67903cacd5173552489277e09464ab"
+  },
+  "data/raw/wikipedia/1385052477.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1385052477",
+   "version": "List of Spanish football transfers summer 2016 @ 1385052477",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:14Z",
+   "bytes": 245554,
+   "sha256": "3cf7bcaea18044ac3199ad168f5043481ea8ccb85582c1601b52d6879a7e9287"
+  },
+  "data/raw/wikipedia/1385827313.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1385827313",
+   "version": "List of Italian football transfers summer 2021 @ 1385827313",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:15Z",
+   "bytes": 218105,
+   "sha256": "593539955a6fb21064f5b290ac16ae4e9f98436ba802d996671ebb211231bdb6"
+  },
+  "data/raw/wikipedia/1385857524.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1385857524",
+   "version": "List of Scottish football transfers summer 2015 @ 1385857524",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:14Z",
+   "bytes": 108259,
+   "sha256": "7131c90bd4009e4ef16a613afb4fc6e7a637b0a7afba0c690eeaab05b058838e"
+  },
+  "data/raw/wikipedia/1385857549.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1385857549",
+   "version": "List of Scottish football transfers summer 2021 @ 1385857549",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:15Z",
+   "bytes": 107587,
+   "sha256": "9c33ad6f10fd90daf4cf6e596088c05a5f3519b4e7883c591377013a21abfff3"
+  },
+  "data/raw/wikipedia/1385857570.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1385857570",
+   "version": "List of Scottish football transfers summer 2024 @ 1385857570",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:16Z",
+   "bytes": 147769,
+   "sha256": "3bcbcf36aed7fc333a4c9e4f7fad8b3a31e5e8cfdb13f545141a85e225481746"
+  },
+  "data/raw/wikipedia/1385862564.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1385862564",
+   "version": "List of English football transfers summer 2023 @ 1385862564",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:15Z",
+   "bytes": 381884,
+   "sha256": "a2d1411d2aac4d11b674bc9bcaaafa4284728e58816ff974d9799484c813e2d5"
+  },
+  "data/raw/wikipedia/1385866250.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1385866250",
+   "version": "List of English football transfers summer 2024 @ 1385866250",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:15Z",
+   "bytes": 422629,
+   "sha256": "1c5a1393ff77429bc945982b6e0361279f98b5dd22b600e4d31e3c16b84a89bc"
+  },
+  "data/raw/wikipedia/1385891818.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1385891818",
+   "version": "List of Scottish football transfers summer 2020 @ 1385891818",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:15Z",
+   "bytes": 100203,
+   "sha256": "f2b82e63e65ab7bece13db31e9060d1e24bfbcbec92bfa64235765dddc818f7f"
+  },
+  "data/raw/wikipedia/1385894457.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1385894457",
+   "version": "List of English football transfers summer 2022 @ 1385894457",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:15Z",
+   "bytes": 330708,
+   "sha256": "9ba679fe109bae1733e5a414d0191a139f15b4d4af2097e09b43144a4d4050a0"
+  },
+  "data/raw/wikipedia/1386401968.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386401968",
+   "version": "List of Belgian football transfers summer 2015 @ 1386401968",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:15Z",
+   "bytes": 197374,
+   "sha256": "0159f5b6f5a9a5dfba8c8b069d0016a38fa7dcdbbf0185e8c566a67b43eacffe"
+  },
+  "data/raw/wikipedia/1386401976.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386401976",
+   "version": "List of Belgian football transfers summer 2016 @ 1386401976",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:15Z",
+   "bytes": 241752,
+   "sha256": "3147a9c08a16d863cad3f8eeb247de9259583bf24be11aa9a52584e287b7aaf8"
+  },
+  "data/raw/wikipedia/1386401988.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386401988",
+   "version": "List of Belgian football transfers summer 2017 @ 1386401988",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:15Z",
+   "bytes": 371670,
+   "sha256": "3e1b97c961fc14ae1bf0af32d25c797bb946ce1976336e996d22d90e500128d6"
+  },
+  "data/raw/wikipedia/1386402002.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386402002",
+   "version": "List of Belgian football transfers summer 2018 @ 1386402002",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:15Z",
+   "bytes": 410110,
+   "sha256": "dabca76162780b4e32b43e551fee1f78d323b81c8932593d1ac4306942e9c26c"
+  },
+  "data/raw/wikipedia/1386402004.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386402004",
+   "version": "List of Belgian football transfers summer 2019 @ 1386402004",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:15Z",
+   "bytes": 375361,
+   "sha256": "0fb34e1232142fe24bbdeeb6c89c2609f5346abcd1bb4420994b9018e2a03986"
+  },
+  "data/raw/wikipedia/1386402006.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386402006",
+   "version": "List of Belgian football transfers summer 2020 @ 1386402006",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:15Z",
+   "bytes": 150923,
+   "sha256": "2b4c5a24bde641d72ffb089d668c70e0d3f54bb253d8319d04c1655985d4b241"
+  },
+  "data/raw/wikipedia/1386402012.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386402012",
+   "version": "List of Belgian football transfers summer 2021 @ 1386402012",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:15Z",
+   "bytes": 130018,
+   "sha256": "51a938d2780261bfe66d207adc4022c066b71a8fa8fd5db813891536f9e969e0"
+  },
+  "data/raw/wikipedia/1386402020.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386402020",
+   "version": "List of Belgian football transfers summer 2022 @ 1386402020",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:15Z",
+   "bytes": 195693,
+   "sha256": "72f1a9fd05a613cf1256678751e76acd76a0e856a6bb3c7904f26076a4f1953f"
+  },
+  "data/raw/wikipedia/1386402023.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386402023",
+   "version": "List of Belgian football transfers summer 2023 @ 1386402023",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:16Z",
+   "bytes": 189092,
+   "sha256": "64980f8747a475e737642377e3efa2cdca4c411923f5fab3e87d96250a849768"
+  },
+  "data/raw/wikipedia/1386402034.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386402034",
+   "version": "List of Belgian football transfers summer 2025 @ 1386402034",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:16Z",
+   "bytes": 240698,
+   "sha256": "cc556cc22086d563afd796bf36824201185cb00683913e0266b23d8c6c7d2603"
+  },
+  "data/raw/wikipedia/1386402126.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386402126",
+   "version": "List of Dutch football transfers summer 2016 @ 1386402126",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:15Z",
+   "bytes": 79415,
+   "sha256": "83815b0cf5f8eeab020ed7726a00d126ea6a301180ae38c1fbe4224f9282b389"
+  },
+  "data/raw/wikipedia/1386402127.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386402127",
+   "version": "List of Dutch football transfers summer 2015 @ 1386402127",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:15Z",
+   "bytes": 101011,
+   "sha256": "f295b086bfeb859dab1972774fe6af5aba6985d76f68184d0790f1d09f18a6bc"
+  },
+  "data/raw/wikipedia/1386402132.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386402132",
+   "version": "List of Dutch football transfers summer 2017 @ 1386402132",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:15Z",
+   "bytes": 128186,
+   "sha256": "d20afc4ccc5fcbdbb7804409b57c9bc27fc072e4311306d254577b1717e5a3c1"
+  },
+  "data/raw/wikipedia/1386402136.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386402136",
+   "version": "List of Dutch football transfers summer 2018 @ 1386402136",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:15Z",
+   "bytes": 82157,
+   "sha256": "257378077cf572f2398445f18fb800da3b04827e3e3c5f32952f20713330de12"
+  },
+  "data/raw/wikipedia/1386402138.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386402138",
+   "version": "List of Dutch football transfers summer 2019 @ 1386402138",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:15Z",
+   "bytes": 33742,
+   "sha256": "88f9b56cc8dc40bba83e660e22b8349dece92332f92e16d612b4fa658416ad77"
+  },
+  "data/raw/wikipedia/1386402149.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386402149",
+   "version": "List of Dutch football transfers summer 2020 @ 1386402149",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:15Z",
+   "bytes": 168546,
+   "sha256": "9fb88f63897a8a215ef108cea56619d072b5827a4063b24d2f5466fe8a780249"
+  },
+  "data/raw/wikipedia/1386402152.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386402152",
+   "version": "List of Dutch football transfers summer 2021 @ 1386402152",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:15Z",
+   "bytes": 149589,
+   "sha256": "605be1a55181c38370e3813ba65b3f93b25d1bbabd8a45a7c371ce37d0a06496"
+  },
+  "data/raw/wikipedia/1386402153.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386402153",
+   "version": "List of Dutch football transfers summer 2022 @ 1386402153",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:16Z",
+   "bytes": 133596,
+   "sha256": "2958f4ad89890bdfdcf574ea2da45bd1030ee5088afb0db86976ec33c715f5a6"
+  },
+  "data/raw/wikipedia/1386402157.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386402157",
+   "version": "List of Dutch football transfers summer 2023 @ 1386402157",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:16Z",
+   "bytes": 128455,
+   "sha256": "b00e116bc98f1fc41f424601751eafab15c19d9b7d8bd7bc75374de044b9a1fa"
+  },
+  "data/raw/wikipedia/1386402163.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386402163",
+   "version": "List of Dutch football transfers summer 2024 @ 1386402163",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:16Z",
+   "bytes": 71439,
+   "sha256": "d38d4a9c13cefa893008850f816ae9511b2cc169ee6af15d1bf0078eaed75ea0"
+  },
+  "data/raw/wikipedia/1386402209.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386402209",
+   "version": "List of English football transfers summer 2017 @ 1386402209",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:14Z",
+   "bytes": 186432,
+   "sha256": "b1ae1192049491004e6b3d05e5fdd8729ef348350ad90f38c8ca92aecb4741bb"
+  },
+  "data/raw/wikipedia/1386402213.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386402213",
+   "version": "List of English football transfers summer 2018 @ 1386402213",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:15Z",
+   "bytes": 187701,
+   "sha256": "fcd42ea3951fad7afdf8f588e77e28aac89d13bb87f69bc56be837a25e684aa4"
+  },
+  "data/raw/wikipedia/1386402215.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386402215",
+   "version": "List of English football transfers summer 2019 @ 1386402215",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:15Z",
+   "bytes": 125440,
+   "sha256": "75ed6ecbbae4b32b460a933c397433201f2b8f086177267c30a46ae6ca835fb4"
+  },
+  "data/raw/wikipedia/1386402347.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386402347",
+   "version": "List of Italian football transfers summer 2018 @ 1386402347",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:15Z",
+   "bytes": 349700,
+   "sha256": "34e17bab2bdd41ebb20993b12fe1a86df2c64d81572d3228968834d295409d16"
+  },
+  "data/raw/wikipedia/1386402352.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386402352",
+   "version": "List of Italian football transfers summer 2024 @ 1386402352",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:15Z",
+   "bytes": 246604,
+   "sha256": "95360bf12537666d006c6c6f5a7a64dd4d2c14296153115ad996013ca5938797"
+  },
+  "data/raw/wikipedia/1386402394.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386402394",
+   "version": "List of Scottish football transfers summer 2016 @ 1386402394",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:14Z",
+   "bytes": 94262,
+   "sha256": "d8ec94a7a7231f26ea038b1789714e4e9f284563ee5f852456406a0ff4778d25"
+  },
+  "data/raw/wikipedia/1386402396.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386402396",
+   "version": "List of Scottish football transfers summer 2019 @ 1386402396",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:15Z",
+   "bytes": 114649,
+   "sha256": "4114c4a4baf3ae8d0940cbae9cba80ebb3cd58bbea42438a3631b4f6bb5db83d"
+  },
+  "data/raw/wikipedia/1386411038.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1386411038",
+   "version": "List of English football transfers summer 2020 @ 1386411038",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:15Z",
+   "bytes": 302879,
+   "sha256": "95094e32e7ba11a4984eb6f55c72432d29590de431c3b0b8c29d80459c5711ce"
+  },
+  "data/raw/wikipedia/1387715733.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387715733",
+   "version": "List of Spanish football transfers summer 2015 @ 1387715733",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:14Z",
+   "bytes": 276366,
+   "sha256": "e865db4a44fdb5f6199f673f9b63d8d9b47ac21c7846401259fff68cfebe0a55"
+  },
+  "data/raw/wikipedia/1387916549.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1387916549",
+   "version": "List of Spanish football transfers summer 2019 @ 1387916549",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:15Z",
+   "bytes": 235329,
+   "sha256": "8efcf471efe7a55b431b12594ebaef8e2a9a8e70ee629d67866f5d06e5e99f89"
+  },
+  "data/raw/wikipedia/1388057804.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388057804",
+   "version": "List of Scottish football transfers summer 2018 @ 1388057804",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:14Z",
+   "bytes": 121614,
+   "sha256": "c3643c3ccc344e8911d5da026a4de92b175c1b178648739a48f50a316a97f1e8"
+  },
+  "data/raw/wikipedia/1388783214.wiki": {
+   "url": "https://en.wikipedia.org/w/index.php?oldid=1388783214",
+   "version": "List of English football transfers summer 2025 @ 1388783214",
+   "licence": "CC BY-SA 4.0",
+   "retrieved_utc": "2026-12-02T23:47:15Z",
+   "bytes": 427639,
+   "sha256": "4c75b892eabcc20e4cb45402e29832b28bd6ebd0fe018a3648e372ae2af11f4b"
+  },
+  "data/raw/wyscout/matches.zip": {
+   "url": "https://ndownloader.figshare.com/files/14464622",
+   "version": "10.6084/m9.figshare.7770422.v1",
+   "licence": "CC BY 4.0",
+   "retrieved_utc": "2026-12-03T21:16:00Z",
+   "bytes": 645097,
+   "sha256": "c8f92bb7533e5c127e043cee764c991b5c25b4f5e70a65be931baae0b1765ce9"
+  },
+  "data/raw/wyscout/players.json": {
+   "url": "https://ndownloader.figshare.com/files/15073721",
+   "version": "10.6084/m9.figshare.7765196.v3",
+   "licence": "CC BY 4.0",
+   "retrieved_utc": "2026-12-03T21:15:57Z",
+   "bytes": 1737347,
+   "sha256": "877a111cb1005b73df5645e9338bd74fb4b496bace2fbc545a72abb3b73efa2e"
+  },
+  "data/raw/wyscout/teams.json": {
+   "url": "https://ndownloader.figshare.com/files/15073697",
+   "version": "10.6084/m9.figshare.7765310.v3",
+   "licence": "CC BY 4.0",
+   "retrieved_utc": "2026-12-03T21:15:58Z",
+   "bytes": 27404,
+   "sha256": "9f7a4a3b3d92c0be33f40613ad6e6eb4316c3b9771ec74c61a22c9b8ece23a4d"
+  }
+ }
+}

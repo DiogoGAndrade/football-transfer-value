@@ -1,0 +1,21 @@
+Synthetic fixture. All players, clubs and amounts are invented.
+
+== La Liga ==
+=== South City ===
+====In====
+{| class="wikitable"
+|-
+!Date !!Player !!From !!Type !!Fee !!Ref
+|-
+| 1 July 2018 || [[Ann Alpha]] || [[North Town F.C.|North Town]] || Transfer || €2.8M ||
+|-
+| 2 July 2018 || [[Gil Eta]] || [[East Rovers]] ||colspan=2|Loan return ||
+|}
+=== [[North Town F.C.|North Town]] ===
+====Out====
+{| class="wikitable"
+|-
+!Date !!Player !!To !!Type !!Fee !!Ref
+|-
+| 1 July 2018 || [[Ann Alpha]] || [[South City F.C.|South City]] || Transfer || €2.8M ||
+|}

@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Football Transfer Value: how well can a reported fee be estimated?</title>
+  <meta name="description" content="An independent study of reported football transfer fees: models, uncertainty, errors and limits.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="page">
+  <header class="side">
+    <p class="site-name">Football Transfer Value</p>
+    <nav aria-label="Sections">
+      <ul>
+        <li><a href="#question">The question</a></li>
+        <li><a href="#disclosure">Who publishes a fee</a></li>
+        <li><a href="#models">Models and references</a></li>
+        <li><a href="#holdout">Expected and reported</a></li>
+        <li><a href="#uncertainty">How uncertain</a></li>
+        <li><a href="#failures">Where it fails</a></li>
+        <li><a href="#importance">What it relies on</a></li>
+        <li><a href="#method">Data, method, limits</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <noscript>
+      <p class="notice">The numbers and charts on this page are filled in by a small local script.
+      Enable JavaScript, or read the reports in the <code>reports/</code> folder.</p>
+    </noscript>
+    <p class="notice" id="load-error" hidden>The data file did not load. Rebuild it with
+    <code>python scripts/export_site.py</code>.</p>
+
+    <section id="question" aria-labelledby="question-title">
+      <h1 id="question-title">Does the transfer market misprice players?</h1>
+      <p class="answer">This study does not answer that.</p>
+      <p>It estimates what fee was typically reported for a deal with given characteristics. The gap
+      between a reported fee and that expectation mixes information the model never saw, errors in
+      reporting and chance with anything one might call mispricing. No later outcome was studied
+      that could separate them, so the results neither support nor reject it.</p>
+
+      <h2>What it can answer</h2>
+      <p>How well can the <strong>reported fee</strong> of a paid, permanent summer transfer be
+      estimated from information available beforehand?</p>
+      <p>Better than simple references, with wide uncertainty. On a test set of
+      <span data-v="holdout_n"></span> transfers from the 2024 and 2025 summer windows, scored once,
+      the primary model had a log error of <strong data-v="primary_log_mae"></strong>, against
+      <strong data-v="median_log_mae"></strong> for a single historical median.
+      <strong data-v="within_2"></strong> of held-out reported fees were within a factor of two of
+      the model expectation, and <strong data-v="within_1_5"></strong> within a factor of
+      <span class="nowrap">one and a half</span>.</p>
+      <p class="aside">Log error is the average distance between the logarithms of the expected and
+      reported fee. Zero is exact; lower is better. It measures misses as ratios, so being twice too
+      high counts the same for a small deal as for a large one.</p>
+      <p class="aside">The primary model assumes the buyer is known. It is an estimate conditional on
+      who is buying, not a price for a player. A second model without the buyer is less accurate and
+      is shown beside it.</p>
+      <ul class="plain">
+        <li>A <strong>reported fee</strong> is what editors recorded from press and club sources. It is
+          not a verified contract amount.</li>
+        <li>A <strong>model expectation</strong> is the fee typically reported for deals like this one.
+          It is not a market value or a measure of what a player is worth.</li>
+        <li>A gap between the two is not evidence of mispricing in the transfer market.</li>
+      </ul>
+      <p class="source">Source: <a href="https://github.com/DiogoGAndrade/football-transfer-value/blob/main/reports/explainability_and_errors.md"><code>reports/explainability_and_errors.md</code></a>, sections 1 and 6;
+      <a href="https://github.com/DiogoGAndrade/football-transfer-value/blob/main/reports/final_results.json"><code>reports/final_results.json</code></a>.</p>
+    </section>
+
+    <section id="disclosure" aria-labelledby="disclosure-title">
+      <h2 id="disclosure-title">Who publishes a fee</h2>
+      <p>Only <strong data-v="disclosed_share"></strong> of non-free permanent deals carry a published
+      amount. The rest are undisclosed, which is not the same as zero. Everything on this page
+      describes deals whose fee was published and is not offered for undisclosed, free or loan
+      moves.</p>
+      <p><label for="disclosure-by">Split the disclosure share by</label>
+        <select id="disclosure-by"></select></p>
+      <div id="disclosure-chart" class="chart"></div>
+      <p id="disclosure-note" class="aside"></p>
+      <p>Disclosure is strongly selective, and which national lists have a fee column changes from
+      year to year. The league mix therefore differs between the training and test periods.</p>
+      <p class="source">Source: <a href="https://github.com/DiogoGAndrade/football-transfer-value/blob/main/reports/cohort_and_selection_bias.md"><code>reports/cohort_and_selection_bias.md</code></a>, sections 3 and 6.</p>
+    </section>
+
+    <section id="models" aria-labelledby="models-title">
+      <h2 id="models-title">Models against simple references</h2>
+      <p>Seven candidates: two kinds of median as references, then ridge regression and gradient
+      boosting, each with and without information about the buying club. The choice was made on the
+      2022 window. The models then scored the 2024 and 2025 windows once. That test was not blind:
+      while the data was built and checked, before any model was fitted, the AI assistant doing
+      the work saw some fees from those years. No rule depends on an amount.</p>
+      <fieldset class="switch">
+        <legend>Measure</legend>
+        <label><input type="radio" name="metric" value="log_mae" checked><span>Log error</span></label>
+        <label><input type="radio" name="metric" value="median_ae_eur"><span>Median miss in euros</span></label>
+        <label><input type="radio" name="metric" value="median_ratio"><span>Typical expected ÷ reported</span></label>
+      </fieldset>
+      <div id="models-chart" class="chart"></div>
+      <p id="models-note" class="aside"></p>
+      <p>Knowing the buyer changes holdout log error from
+      <span data-v="origin_log_mae"></span> to <span data-v="primary_log_mae"></span>: a difference of
+      <strong data-v="destination_gain"></strong>, with a 95% interval from
+      <span data-v="destination_gain_low"></span> to <span data-v="destination_gain_high"></span>.
+      Ridge regression with the buyer reaches <span data-v="ridge_log_mae"></span>, so a linear model
+      gets most of the way.</p>
+      <p>The primary model's log error rose from <span data-v="validation_log_mae"></span> on the 2022
+      window, which was also used to choose it, to <span data-v="primary_log_mae"></span> on the
+      holdout. Earlier test years inside the training period gave <span data-v="rolling"></span> for
+      2019 to 2021, so error in 2022 was lower than in those years.</p>
+      <p class="source">Source: <a href="https://github.com/DiogoGAndrade/football-transfer-value/blob/main/reports/final_results.json"><code>reports/final_results.json</code></a>,
+      <a href="https://github.com/DiogoGAndrade/football-transfer-value/blob/main/reports/model_selection.json"><code>reports/model_selection.json</code></a>.</p>
+    </section>
+
+    <section id="holdout" aria-labelledby="holdout-title">
+      <h2 id="holdout-title">Expected and reported fees on the holdout</h2>
+      <p>The <span data-v="holdout_n"></span> held-out deals, counted in groups. No player, club or
+      individual deal is shown.</p>
+      <fieldset class="switch" data-variant-switch>
+        <legend>Model shown</legend>
+      </fieldset>
+      <h3>How far the reported fee was from the model expectation</h3>
+      <div id="ratio-chart" class="chart"></div>
+      <h3>Outside the intervals</h3>
+      <div id="outside-table" class="chart"></div>
+      <p class="aside">A number that would single out fewer than five deals is withheld. For the same
+      reason there is no table of expectation range against reported range, and no plot of single
+      deals.</p>
+      <p>A reported fee <strong>below model expectation</strong> is not evidence of a bargain, and one
+      <strong>above model expectation</strong> is not evidence that the buyer paid too much. The model
+      does not see, among other things:</p>
+      <ul class="plain">
+        <li>time left on the contract, release clauses and wages</li>
+        <li>bargaining position and the selling club's finances</li>
+        <li>injuries and fitness</li>
+        <li>add-ons, instalments, sell-on shares and swaps</li>
+        <li>minutes played, season-by-season performance and playing level</li>
+        <li>what the buyer expected the player to become</li>
+        <li>whether the reported figure was accurate</li>
+      </ul>
+      <p class="source">Source: <a href="https://github.com/DiogoGAndrade/football-transfer-value/blob/main/reports/site_aggregates.md"><code>reports/site_aggregates.md</code></a>,
+      <a href="https://github.com/DiogoGAndrade/football-transfer-value/blob/main/reports/final_evaluation.md"><code>reports/final_evaluation.md</code></a> sections 2 and 5.</p>
+    </section>
+
+    <section id="uncertainty" aria-labelledby="uncertainty-title">
+      <h2 id="uncertainty-title">How uncertain an estimate is</h2>
+      <p>For the primary model, the 80% interval is the expectation divided and multiplied by
+      <strong data-v="factor80"></strong>; the 90% interval by
+      <strong data-v="factor90"></strong>. Move the slider to see what that does to a number. This is
+      arithmetic on a hypothetical expectation, not an estimate for any player.</p>
+      <fieldset class="switch" data-variant-switch>
+        <legend>Model shown</legend>
+      </fieldset>
+      <div class="ruler">
+        <label for="expectation">If the model expectation were
+          <output id="expectation-value" for="expectation"></output></label>
+        <input type="range" id="expectation">
+        <div id="ruler-scale" aria-hidden="true"></div>
+        <p id="ruler-text" aria-live="polite"></p>
+      </div>
+      <h3>How often the reported fee fell inside</h3>
+      <p>Interval widths were set on the 2023 window and checked once on 2024 and 2025. A well
+      calibrated 80% interval should contain about 80% of reported fees.</p>
+      <div id="coverage-chart" class="chart"></div>
+      <p>For the primary model, coverage is close to nominal overall
+      (<span data-v="coverage80"></span> at 80%) but only <span data-v="under1_coverage80"></span> for
+      reported fees under €1m. Its 90% interval covers more than it claims
+      (<span data-v="coverage90"></span>), because 2023 had a heavier tail of large misses. The median
+      interval is <span data-v="width80"></span> wide at 80% and <span data-v="width90"></span> at
+      90%.</p>
+      <p class="aside">The intervals cover model error as seen in 2023. They do not cover errors in
+      the reported fee itself, selection into disclosure or a change in the market, and coverage in a
+      later period is not guaranteed.</p>
+      <p class="source">Source: <a href="https://github.com/DiogoGAndrade/football-transfer-value/blob/main/reports/final_results.json"><code>reports/final_results.json</code></a>;
+      <a href="https://github.com/DiogoGAndrade/football-transfer-value/blob/main/reports/explainability_and_errors.md"><code>reports/explainability_and_errors.md</code></a> section 4.</p>
+    </section>
+
+    <section id="failures" aria-labelledby="failures-title">
+      <h2 id="failures-title">Where the model fails</h2>
+      <p>Errors are pulled towards the middle. For the <span data-v="under1_n"></span> held-out deals
+      with a reported fee under €1m, the primary model's median expectation was
+      <strong data-v="under1_ratio"></strong> times the report; at €40m and above it was
+      <strong data-v="over40_ratio"></strong> times. <strong>The model is not usable for deals
+      reported under about €1m.</strong></p>
+      <fieldset class="switch" data-variant-switch>
+        <legend>Model shown</legend>
+      </fieldset>
+      <h3>By reported fee</h3>
+      <div id="bands-chart" class="chart"></div>
+      <p class="aside">Grouping by the reported fee conditions on the outcome, so any model with error
+      tends to expect too much for the cheapest deals and too little for the dearest. The size of the
+      effect is still a practical limit.</p>
+      <h3>By other groups</h3>
+      <p><label for="group-by">Group the held-out deals by</label> <select id="group-by"></select></p>
+      <div id="groups-chart" class="chart"></div>
+      <p id="groups-note" class="aside"></p>
+      <p class="source">Source: <a href="https://github.com/DiogoGAndrade/football-transfer-value/blob/main/reports/final_results.json"><code>reports/final_results.json</code></a>;
+      <a href="https://github.com/DiogoGAndrade/football-transfer-value/blob/main/reports/final_evaluation.md"><code>reports/final_evaluation.md</code></a> sections 6 and 7.</p>
+    </section>
+
+    <section id="importance" aria-labelledby="importance-title">
+      <h2 id="importance-title">What the model relies on</h2>
+      <p>Each input was shuffled in the holdout data, and the rise in log error recorded. A longer bar
+      means the fitted model leans on that input more. <strong>This is not a causal effect.</strong>
+      Related inputs share importance, and shuffling creates combinations that never occur.</p>
+      <fieldset class="switch" data-variant-switch>
+        <legend>Model shown</legend>
+      </fieldset>
+      <div id="importance-chart" class="chart"></div>
+      <p><button type="button" id="importance-all" aria-controls="importance-chart"
+        aria-expanded="false">Show all inputs</button></p>
+      <p>With the buyer known, the largest single input describes the buying club, not the player: it
+      stands for budget, league and recruiting level together, and the data cannot separate them.</p>
+      <p>Removing career statistics, a sensitivity run fixed in advance and measured on 2022, moved
+      log error from <span data-v="career_all_buyer"></span> to
+      <span data-v="career_none_buyer"></span> with the buyer, and from
+      <span data-v="career_all_origin"></span> to <span data-v="career_none_origin"></span> without
+      it. Goals add little as measured here, using career totals from articles with no minutes and no
+      season-by-season performance. That says something about these inputs, not about the importance
+      of goals.</p>
+      <p class="source">Source: <a href="https://github.com/DiogoGAndrade/football-transfer-value/blob/main/reports/final_results.json"><code>reports/final_results.json</code></a>,
+      <a href="https://github.com/DiogoGAndrade/football-transfer-value/blob/main/reports/model_selection.json"><code>reports/model_selection.json</code></a>.</p>
+    </section>
+
+    <section id="method" aria-labelledby="method-title">
+      <h2 id="method-title">Data, method, licences and limits</h2>
+
+      <h3>Data</h3>
+      <p>Transfer lists and player articles from Wikipedia at pinned revisions, with identifiers from
+      Wikidata and exchange rates from the ECB. A fee here is a <strong>reported</strong> headline
+      figure compiled by editors from press and club sources, not a verified contract value. Of
+      <span data-v="numeric_deals"></span> deals with a numeric fee,
+      <span data-v="primary_rows"></span> passed the cohort rules. No market values, Transfermarkt
+      data, wages or contract information are used.</p>
+      <details>
+        <summary>Every filtering step, with counts</summary>
+        <div id="funnel-table" class="chart"></div>
+      </details>
+
+      <h3>Method</h3>
+      <ul>
+        <li>Target: the natural logarithm of the reported fee in nominal euros.</li>
+        <li>Article inputs are read as they stood no later than 31 May of the window year, and at
+          least 30 days before the move. Moves the article showed as already agreed by then were
+          removed. Age is taken at 31 May.</li>
+        <li>Splits follow time: models were chosen on 2022, refitted on
+          <span data-v="fitting_n"></span> rows up to 2022, interval widths set on
+          <span data-v="calibration_n"></span> rows from 2023, then 2024 and 2025 were scored once.</li>
+        <li>Of the <span data-v="holdout_n"></span> held-out rows
+          (<span data-v="holdout_players"></span> players),
+          <span data-v="holdout_unseen"></span> concern players not in the fitting data.</li>
+        <li>Intervals are split-conformal. Uncertainty on log error resamples whole players.</li>
+        <li>Results come from code commit <code data-v="code_commit"></code>.</li>
+      </ul>
+      <p>The periods are not alike:</p>
+      <div id="splits-table" class="chart"></div>
+      <p class="aside">Log R² elsewhere in the reports measures variation in the logarithm of fees. It
+      is not accuracy in euros.</p>
+
+      <h3>Limits</h3>
+      <ul>
+        <li>Disclosed, paid, permanent summer transfers only, and very unevenly by country.</li>
+        <li>The manual audit could confirm only 3 of 57 sampled amounts from a readable cited page,
+          because many citations are to sites that refuse automated reading.</li>
+        <li>498 primary rows cite only the BBC and were not verified at source. At least one cites a
+          commercial shirt shop.</li>
+        <li>Uncited upstream figures may originate in sources this project may not use. That cannot
+          be excluded.</li>
+        <li>One reader, the AI assistant that built the pipeline, did the manual audit and the review of
+          announcement dates. Neither was independently checked.</li>
+        <li>Early downloads exceeded Wikimedia's limit for unidentified clients before a throttle was
+          added.</li>
+        <li>The 2024–2025 test was not blind, as explained under the models.</li>
+        <li>Moves already announced were removed after reading articles flagged by a text screen. The
+          screen's recall was not measured, so some may remain.</li>
+        <li>No contract length, wages, injuries, add-ons or negotiation information.</li>
+        <li>Intervals are wide, and cover low reported fees badly.</li>
+        <li>Importances are not causes, and a gap from model expectation is not a verdict on a deal.</li>
+        <li>Not valid for undisclosed, free or loan moves, winter windows, or leagues and years unlike
+          the sample.</li>
+      </ul>
+
+      <h3>Licences and attribution</h3>
+      <ul>
+        <li>The numbers and charts on this page are derived from Wikipedia contributors' transfer
+          lists and player articles and are shared under
+          <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. The material was
+          parsed, merged, converted to euros, filtered and summarised. The list pages and revisions
+          used are in the <a href="https://github.com/DiogoGAndrade/football-transfer-value/blob/main/ATTRIBUTION.md">attribution file</a>. The licence covers the
+          compilation and does not certify any figure.</li>
+        <li><a href="https://www.wikidata.org/">Wikidata</a> contributors, CC0.</li>
+        <li>Source: ECB statistics. Rates were used only for conversion.</li>
+        <li>Pappalardo, L., Cintia, P., Rossi, A. et al. "A public data set of spatio-temporal match
+          events in soccer competitions". <i>Scientific Data</i> 6, 236 (2019),
+          <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Used for a join audit
+          only.</li>
+        <li>The project's own code is under the <a href="https://github.com/DiogoGAndrade/football-transfer-value/blob/main/LICENSE">MIT licence</a>, which does not
+          cover the data.</li>
+      </ul>
+      <p>No player, club or individual deal is shown. Player-level revision lists are deliberately not
+      published, so an outside rebuild cannot be checked against the original byte for byte.
+      Independent project. Nothing here is legal or financial advice.</p>
+      <p class="source">Source: <a href="https://github.com/DiogoGAndrade/football-transfer-value/blob/main/reports/cohort_and_selection_bias.md">cohort and
+      selection bias</a>, <a href="https://github.com/DiogoGAndrade/football-transfer-value/blob/main/reports/final_evaluation.md">final evaluation</a>,
+      <a href="https://github.com/DiogoGAndrade/football-transfer-value/blob/main/reports/extraction_audit.md">extraction audit</a>,
+      <a href="https://github.com/DiogoGAndrade/football-transfer-value/blob/main/docs/data_licences.md">data licences</a>,
+      <a href="https://github.com/DiogoGAndrade/football-transfer-value/blob/main/docs/publication_limitations.md">publication limits</a>.</p>
+    </section>
+
+    <footer>
+      <p>An independent Data Science portfolio project by Diogo Andrade.
+      <a href="https://github.com/DiogoGAndrade/football-transfer-value">Code and reports on
+      GitHub</a>.</p>
+    </footer>
+  </main>
+</div>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

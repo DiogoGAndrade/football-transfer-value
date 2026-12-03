@@ -1,0 +1,44 @@
+# Frozen before any model was fitted. See docs/evaluation_protocol.md.
+# Version 2 (amendment 2) was also committed before any fit on real data.
+protocol_version = 2
+seed = 20261202
+
+[splits]  # by summer transfer window year
+train = [2015, 2016, 2017, 2018, 2019, 2020, 2021]
+validation = [2022]
+calibration = [2023]
+holdout = [2024, 2025]
+
+[gate]
+min_development_transfers = 300
+min_later_test_transfers = 50
+
+[baseline]
+# Smallest group that gets its own median before falling back.
+min_group_size = 10
+
+[selection]
+primary_metric = "log_mae"
+simplicity_margin = 0.01
+# Destination information must improve validation log MAE by this much.
+destination_margin = 0.01
+
+[grid.ridge]
+alpha = [0.1, 0.3, 1.0, 3.0, 10.0, 30.0, 100.0]
+
+[grid.hist_gradient_boosting]
+loss = ["squared_error", "absolute_error"]
+learning_rate = [0.02, 0.05]
+max_leaf_nodes = [7, 15, 31]
+min_samples_leaf = [10, 30]
+max_iter = [300]
+
+[intervals]
+levels = [0.8, 0.9]
+rehearsal_train = [2015, 2016, 2017, 2018, 2019]
+rehearsal_calibration = [2020]
+rehearsal_test = [2021]
+
+[reporting]
+min_subgroup_n = 20
+bootstrap_resamples = 2000

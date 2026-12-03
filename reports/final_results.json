@@ -1,0 +1,1617 @@
+{
+ "code_commit": "988bfd5147a50231c045edcc9bab405a38993191",
+ "fingerprints": {
+  "data/processed/transfers.csv": "58116d9cdf69d497b9d2b6e55621e04373328963c8dc75e07d27136fe743bf8c",
+  "configs/evaluation.toml": "ebf7a141dc25f155f748a3403eaf25d01314ac625bbac1adf680117203745dd6",
+  "configs/sources.toml": "0f108662607f86d055e1eba3c1598919b0be90a2954e6327c70092e3af1ba190",
+  "configs/announcement_review.csv": "5c277d95f4406814c097ddf8e85efd178cd1cca2c450b7ab268d72cdd2280aef",
+  "configs/source_manifest.json": "7d0054daa4c0d94a6eba51b59d29e3e6f6a54992d969e23fb6a0b6120ca93ba1",
+  "configs/wikipedia_revisions.json": "b1ae2cfb0c7900de8230de5fc2a01179192c138f319282edd6cea7cad615f500",
+  "configs/player_revisions.json": "517ef88c14ae5339c270e5eac20aabac55474346b20fac3da78af8fb3d9706dd"
+ },
+ "splits": {
+  "train": [
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021
+  ],
+  "validation": [
+   2022
+  ],
+  "calibration": [
+   2023
+  ],
+  "holdout": [
+   2024,
+   2025
+  ]
+ },
+ "counts": {
+  "fitting": 972,
+  "calibration": 171,
+  "holdout": 315,
+  "holdout_players": 303,
+  "holdout_unseen_player_rows": 284,
+  "holdout_wider_only": 0
+ },
+ "selected": {
+  "player_and_origin": "hist_gradient_boosting | player_and_origin",
+  "known_destination": "hist_gradient_boosting | known_destination"
+ },
+ "primary": "hist_gradient_boosting | known_destination",
+ "results": {
+  "historical_median": {
+   "n": 315,
+   "log_mae": 1.3379090212178808,
+   "log_rmse": 1.5488181954027576,
+   "log_median_ae": 1.2613553329135723,
+   "log_r2": -0.17445276919757546,
+   "mae_eur": 17407497.449662544,
+   "median_ae_eur": 8940986.197889443,
+   "rmse_eur": 26088242.35653729,
+   "mean_signed_error_eur": -15372859.776565267,
+   "mean_log_error": -0.5969275148347364,
+   "median_ratio": 0.40157991718428604,
+   "params": {},
+   "intervals": [
+    {
+     "level": 0.8,
+     "log_half_width": 2.148434413166788,
+     "fee_factor": 8.571428571428575,
+     "coverage": 0.8412698412698413,
+     "below_lower": 0.06349206349206349,
+     "above_upper": 0.09523809523809523,
+     "median_width_eur": 50728571.42857149
+    },
+    {
+     "level": 0.9,
+     "log_half_width": 2.455029804570513,
+     "fee_factor": 11.646780671002288,
+     "coverage": 0.9079365079365079,
+     "below_lower": 0.05714285714285714,
+     "above_upper": 0.03492063492063492,
+     "median_width_eur": 69365520.20783195
+    }
+   ],
+   "unseen_players": {
+    "n": 284,
+    "log_mae": 1.3379583710274254,
+    "log_rmse": 1.5460617048070084,
+    "log_median_ae": 1.2551071648116352,
+    "log_r2": -0.1451478468302696,
+    "mae_eur": 16700830.212961908,
+    "median_ae_eur": 8820848.14695747,
+    "rmse_eur": 24569661.841891695,
+    "mean_signed_error_eur": -14552672.480713317,
+    "mean_log_error": -0.5504290435325108,
+    "median_ratio": 0.40483513540373806
+   },
+   "seen_players": {
+    "n": 31,
+    "log_mae": 1.3374569132852787,
+    "log_rmse": 1.573846510113219,
+    "log_median_ae": 1.4279525128864154,
+    "log_r2": -0.7313869822188035,
+    "mae_eur": 23881481.16653289,
+    "median_ae_eur": 12972680.886208795,
+    "rmse_eur": 37220385.60223684,
+    "mean_signed_error_eur": -22886833.712757304,
+    "mean_log_error": -1.02291350999061,
+    "median_ratio": 0.3162441847826256
+   }
+  },
+  "conditioned_median | player_and_origin": {
+   "n": 315,
+   "log_mae": 1.1652044851164762,
+   "log_rmse": 1.4423583514017924,
+   "log_median_ae": 1.0032991455500948,
+   "log_r2": -0.018546871394462094,
+   "mae_eur": 15507531.253235143,
+   "median_ae_eur": 8187378.882768866,
+   "rmse_eur": 23185812.718078785,
+   "mean_signed_error_eur": -11135757.043281488,
+   "mean_log_error": -0.264005706016882,
+   "median_ratio": 0.6285660724260841,
+   "params": {
+    "min_group_size": 10
+   },
+   "intervals": [
+    {
+     "level": 0.8,
+     "log_half_width": 1.9981664537761148,
+     "fee_factor": 7.375520336037997,
+     "coverage": 0.8285714285714286,
+     "below_lower": 0.08571428571428572,
+     "above_upper": 0.08571428571428572,
+     "median_width_eur": 52458325.036343336
+    },
+    {
+     "level": 0.9,
+     "log_half_width": 2.4487626830804032,
+     "fee_factor": 11.5740171287081,
+     "coverage": 0.9047619047619048,
+     "below_lower": 0.06666666666666667,
+     "above_upper": 0.02857142857142857,
+     "median_width_eur": 83235690.78392382
+    }
+   ],
+   "unseen_players": {
+    "n": 284,
+    "log_mae": 1.1719857658661765,
+    "log_rmse": 1.4443670946094949,
+    "log_median_ae": 1.0037050558155478,
+    "log_r2": 0.0005453649269019367,
+    "mae_eur": 14916393.133871797,
+    "median_ae_eur": 8190504.659165157,
+    "rmse_eur": 21828971.110576548,
+    "mean_signed_error_eur": -10397551.4360152,
+    "mean_log_error": -0.21372288512796025,
+    "median_ratio": 0.6311257716186964
+   },
+   "seen_players": {
+    "n": 31,
+    "log_mae": 1.1030792034095442,
+    "log_rmse": 1.4238237707198664,
+    "log_median_ae": 0.8520416866474747,
+    "log_r2": -0.41703923612368676,
+    "mae_eur": 20923119.18546707,
+    "median_ae_eur": 8019205.4988422915,
+    "rmse_eur": 33123021.836169925,
+    "mean_signed_error_eur": -17898672.92920491,
+    "mean_log_error": -0.7246612264186173,
+    "median_ratio": 0.5474604499449764
+   }
+  },
+  "ridge | player_and_origin": {
+   "n": 315,
+   "log_mae": 0.8843833506100076,
+   "log_rmse": 1.2174866833272953,
+   "log_median_ae": 0.61782474400448,
+   "log_r2": 0.2742899934086518,
+   "mae_eur": 13763323.671944512,
+   "median_ae_eur": 8815213.089004926,
+   "rmse_eur": 24349773.71600906,
+   "mean_signed_error_eur": 1758232.0678678672,
+   "mean_log_error": 0.41508148235219566,
+   "median_ratio": 1.1942211439269972,
+   "params": {
+    "alpha": 30.0
+   },
+   "intervals": [
+    {
+     "level": 0.8,
+     "log_half_width": 1.2819309120052065,
+     "fee_factor": 3.60359122960524,
+     "coverage": 0.7587301587301587,
+     "below_lower": 0.20952380952380953,
+     "above_upper": 0.031746031746031744,
+     "median_width_eur": 62073353.11131695
+    },
+    {
+     "level": 0.9,
+     "log_half_width": 1.9643880675096081,
+     "fee_factor": 7.130547840930552,
+     "coverage": 0.8888888888888888,
+     "below_lower": 0.1111111111111111,
+     "above_upper": 0.0,
+     "median_width_eur": 130456995.0473357
+    }
+   ],
+   "unseen_players": {
+    "n": 284,
+    "log_mae": 0.9029280610339714,
+    "log_rmse": 1.2375846161377049,
+    "log_median_ae": 0.6249264159722898,
+    "log_r2": 0.26623377210573207,
+    "mae_eur": 13517323.137573555,
+    "median_ae_eur": 9298558.061784659,
+    "rmse_eur": 24312962.660553843,
+    "mean_signed_error_eur": 2150950.67243821,
+    "mean_log_error": 0.4315615537485571,
+    "median_ratio": 1.2242421615155297
+   },
+   "seen_players": {
+    "n": 31,
+    "log_mae": 0.7144898744678875,
+    "log_rmse": 1.0150067673122103,
+    "log_median_ae": 0.5080764875129269,
+    "log_r2": 0.27987602059891425,
+    "mae_eur": 16017005.986826822,
+    "median_ae_eur": 8130341.478750242,
+    "rmse_eur": 24684455.51083394,
+    "mean_signed_error_eur": -1839577.083679787,
+    "mean_log_error": 0.26410276375327185,
+    "median_ratio": 0.9733203969254502
+   }
+  },
+  "hist_gradient_boosting | player_and_origin": {
+   "n": 315,
+   "log_mae": 0.8231681718613917,
+   "log_rmse": 1.1142989806399806,
+   "log_median_ae": 0.6256371564654017,
+   "log_r2": 0.39209160820607203,
+   "mae_eur": 10987522.366401695,
+   "median_ae_eur": 7081311.309305543,
+   "rmse_eur": 16265563.936572751,
+   "mean_signed_error_eur": -4999759.124689838,
+   "mean_log_error": 0.03523061642912632,
+   "median_ratio": 0.8697405106098008,
+   "params": {
+    "loss": "squared_error",
+    "learning_rate": 0.02,
+    "max_leaf_nodes": 31,
+    "min_samples_leaf": 30,
+    "max_iter": 300
+   },
+   "intervals": [
+    {
+     "level": 0.8,
+     "log_half_width": 1.2811464194691489,
+     "fee_factor": 3.6007653477691433,
+     "coverage": 0.8095238095238095,
+     "below_lower": 0.11746031746031746,
+     "above_upper": 0.07301587301587302,
+     "median_width_eur": 43082457.29470219
+    },
+    {
+     "level": 0.9,
+     "log_half_width": 1.7598221047797438,
+     "fee_factor": 5.811403481538891,
+     "coverage": 0.8888888888888888,
+     "below_lower": 0.08888888888888889,
+     "above_upper": 0.022222222222222223,
+     "median_width_eur": 73112458.68142854
+    }
+   ],
+   "unseen_players": {
+    "n": 284,
+    "log_mae": 0.8489517932654449,
+    "log_rmse": 1.14136247984638,
+    "log_median_ae": 0.6484483275926944,
+    "log_r2": 0.3758986838927778,
+    "mae_eur": 10856286.62827753,
+    "median_ae_eur": 7080844.981821068,
+    "rmse_eur": 15885087.354920529,
+    "mean_signed_error_eur": -4535287.306324528,
+    "mean_log_error": 0.05158372656216956,
+    "median_ratio": 0.895175430290461
+   },
+   "seen_players": {
+    "n": 31,
+    "log_mae": 0.586956930611355,
+    "log_rmse": 0.8260758107152237,
+    "log_median_ae": 0.4401690754298109,
+    "log_r2": 0.5230100731459069,
+    "mae_eur": 12189811.064055331,
+    "median_ae_eur": 8225758.125787546,
+    "rmse_eur": 19407078.46203604,
+    "mean_signed_error_eur": -9254920.299391393,
+    "mean_log_error": -0.11458497317681827,
+    "median_ratio": 0.7744414774886457
+   }
+  },
+  "conditioned_median | known_destination": {
+   "n": 315,
+   "log_mae": 1.0623580560359114,
+   "log_rmse": 1.3532361360748422,
+   "log_median_ae": 0.8607195892074397,
+   "log_r2": 0.1034348677182807,
+   "mae_eur": 14529503.447680535,
+   "median_ae_eur": 7967342.821920885,
+   "rmse_eur": 22111316.092488244,
+   "mean_signed_error_eur": -9676613.747153157,
+   "mean_log_error": -0.10648915385188182,
+   "median_ratio": 0.7284124219993844,
+   "params": {
+    "min_group_size": 10
+   },
+   "intervals": [
+    {
+     "level": 0.8,
+     "log_half_width": 1.8808345668719344,
+     "fee_factor": 6.558976483143403,
+     "coverage": 0.8507936507936508,
+     "below_lower": 0.08571428571428572,
+     "above_upper": 0.06349206349206349,
+     "median_width_eur": 58716667.67541908
+    },
+    {
+     "level": 0.9,
+     "log_half_width": 2.3937458713910242,
+     "fee_factor": 10.954451150103337,
+     "coverage": 0.9079365079365079,
+     "below_lower": 0.06666666666666667,
+     "above_upper": 0.025396825396825397,
+     "median_width_eur": 99562543.15755504
+    }
+   ],
+   "unseen_players": {
+    "n": 284,
+    "log_mae": 1.0465458711788964,
+    "log_rmse": 1.3446267211438414,
+    "log_median_ae": 0.8465703563264002,
+    "log_r2": 0.13381354165646364,
+    "mae_eur": 13758897.077591587,
+    "median_ae_eur": 7515966.692414832,
+    "rmse_eur": 20447975.396892894,
+    "mean_signed_error_eur": -8434614.240482382,
+    "mean_log_error": -0.01010410324146369,
+    "median_ratio": 0.7925076419178922
+   },
+   "seen_players": {
+    "n": 31,
+    "log_mae": 1.207218072145341,
+    "log_rmse": 1.429698401948144,
+    "log_median_ae": 0.9276842197165021,
+    "log_r2": -0.4287566361874835,
+    "mae_eur": 21589252.12849541,
+    "median_ae_eur": 10713179.940918721,
+    "rmse_eur": 33726007.05516573,
+    "mean_signed_error_eur": -21054931.808266047,
+    "mean_log_error": -0.989500585250551,
+    "median_ratio": 0.4215329769340936
+   }
+  },
+  "ridge | known_destination": {
+   "n": 315,
+   "log_mae": 0.7098749535976332,
+   "log_rmse": 0.9178272308802073,
+   "log_median_ae": 0.5765827890015842,
+   "log_r2": 0.5875640160859632,
+   "mae_eur": 10399753.79814437,
+   "median_ae_eur": 6021138.326192964,
+   "rmse_eur": 15486905.999778306,
+   "mean_signed_error_eur": -902894.4834062597,
+   "mean_log_error": 0.09180429479209798,
+   "median_ratio": 1.0183408450383091,
+   "params": {
+    "alpha": 1.0
+   },
+   "intervals": [
+    {
+     "level": 0.8,
+     "log_half_width": 1.0976308935343582,
+     "fee_factor": 2.9970572588308655,
+     "coverage": 0.7777777777777778,
+     "below_lower": 0.13333333333333333,
+     "above_upper": 0.08888888888888889,
+     "median_width_eur": 42945652.63468498
+    },
+    {
+     "level": 0.9,
+     "log_half_width": 1.486635546606692,
+     "fee_factor": 4.422192202743033,
+     "coverage": 0.9111111111111111,
+     "below_lower": 0.06984126984126984,
+     "above_upper": 0.01904761904761905,
+     "median_width_eur": 67658918.52774258
+    }
+   ],
+   "unseen_players": {
+    "n": 284,
+    "log_mae": 0.7203709128971347,
+    "log_rmse": 0.9250591218175188,
+    "log_median_ae": 0.5931236385090921,
+    "log_r2": 0.5900348928311352,
+    "mae_eur": 10233790.337160198,
+    "median_ae_eur": 5479055.697475308,
+    "rmse_eur": 15133104.457038159,
+    "mean_signed_error_eur": -389501.45974667463,
+    "mean_log_error": 0.11268538227586784,
+    "median_ratio": 1.034363995764846
+   },
+   "seen_players": {
+    "n": 31,
+    "log_mae": 0.6137184232409081,
+    "log_rmse": 0.8487103406883687,
+    "log_median_ae": 0.4151600672313158,
+    "log_r2": 0.4965128575988924,
+    "mae_eur": 11920193.247160679,
+    "median_ae_eur": 8000528.949108042,
+    "rmse_eur": 18414457.461211592,
+    "mean_signed_error_eur": -5606237.0227392325,
+    "mean_log_error": -0.09949340989792238,
+    "median_ratio": 0.8306769623648419
+   }
+  },
+  "hist_gradient_boosting | known_destination": {
+   "n": 315,
+   "log_mae": 0.6561418287733366,
+   "log_rmse": 0.8703347371179128,
+   "log_median_ae": 0.48789169145537414,
+   "log_r2": 0.6291422942331198,
+   "mae_eur": 9270288.003468098,
+   "median_ae_eur": 6789562.118942045,
+   "rmse_eur": 13200383.524595534,
+   "mean_signed_error_eur": -3144036.72347773,
+   "mean_log_error": 0.04773905115688235,
+   "median_ratio": 0.9022620783499669,
+   "params": {
+    "loss": "squared_error",
+    "learning_rate": 0.02,
+    "max_leaf_nodes": 15,
+    "min_samples_leaf": 10,
+    "max_iter": 300
+   },
+   "intervals": [
+    {
+     "level": 0.8,
+     "log_half_width": 1.0317186603578463,
+     "fee_factor": 2.805884054764803,
+     "coverage": 0.7968253968253968,
+     "below_lower": 0.12698412698412698,
+     "above_upper": 0.0761904761904762,
+     "median_width_eur": 35952866.369825564
+    },
+    {
+     "level": 0.9,
+     "log_half_width": 1.7930699427726662,
+     "fee_factor": 6.007867995541668,
+     "coverage": 0.9523809523809523,
+     "below_lower": null,
+     "above_upper": null,
+     "median_width_eur": 85738568.49200228
+    }
+   ],
+   "unseen_players": {
+    "n": 284,
+    "log_mae": 0.6689692040663919,
+    "log_rmse": 0.8869942275420241,
+    "log_median_ae": 0.4947087180644285,
+    "log_r2": 0.6230797228644127,
+    "mae_eur": 9085696.211785274,
+    "median_ae_eur": 6452990.941971944,
+    "rmse_eur": 12671135.934103588,
+    "mean_signed_error_eur": -2855758.3702551452,
+    "mean_log_error": 0.06247284994441336,
+    "median_ratio": 0.9081592351782686
+   },
+   "seen_players": {
+    "n": 31,
+    "log_mae": 0.5386265196369588,
+    "log_rmse": 0.6994817657004013,
+    "log_median_ae": 0.4099791584707191,
+    "log_r2": 0.6580030819132778,
+    "mae_eur": 10961386.998239806,
+    "median_ae_eur": 7408389.03885687,
+    "rmse_eur": 17311572.348482702,
+    "mean_signed_error_eur": -5785038.41106528,
+    "mean_log_error": -0.08724155709017585,
+    "median_ratio": 0.8275042549158662
+   }
+  }
+ },
+ "bootstrap": {
+  "historical_median": {
+   "log_mae_ci": [
+    1.2501828555652599,
+    1.4230590756166488
+   ],
+   "difference_ci": {
+    "conditioned_median | player_and_origin": [
+     0.11274524916350534,
+     0.2364772643603866
+    ],
+    "conditioned_median | known_destination": [
+     0.19831396470803886,
+     0.3474432151743683
+    ],
+    "hist_gradient_boosting | player_and_origin": [
+     0.41623332756080744,
+     0.6098303718248045
+    ]
+   }
+  },
+  "conditioned_median | player_and_origin": {
+   "log_mae_ci": [
+    1.0739283462777405,
+    1.256162520334733
+   ],
+   "difference_ci": {
+    "historical_median": [
+     -0.23647726436038666,
+     -0.11274524916350535
+    ],
+    "conditioned_median | known_destination": [
+     0.03637268949960214,
+     0.1704623890394969
+    ],
+    "hist_gradient_boosting | player_and_origin": [
+     0.25545810952831693,
+     0.4296486707872435
+    ]
+   }
+  },
+  "ridge | player_and_origin": {
+   "log_mae_ci": [
+    0.7934884381504974,
+    0.9746889402449352
+   ],
+   "difference_ci": {
+    "historical_median": [
+     -0.5639435184700444,
+     -0.34092285608661227
+    ],
+    "conditioned_median | player_and_origin": [
+     -0.37276001779971385,
+     -0.1853919030662402
+    ],
+    "conditioned_median | known_destination": [
+     -0.266489150769377,
+     -0.08510373043933253
+    ],
+    "hist_gradient_boosting | player_and_origin": [
+     0.003242999080780862,
+     0.12077267578193436
+    ]
+   }
+  },
+  "hist_gradient_boosting | player_and_origin": {
+   "log_mae_ci": [
+    0.7447214296715707,
+    0.9057955280830801
+   ],
+   "difference_ci": {
+    "historical_median": [
+     -0.6098303718248045,
+     -0.4162333275608075
+    ],
+    "conditioned_median | player_and_origin": [
+     -0.42964867078724356,
+     -0.25545810952831693
+    ],
+    "conditioned_median | known_destination": [
+     -0.3308351792179218,
+     -0.14801264440489767
+    ]
+   }
+  },
+  "conditioned_median | known_destination": {
+   "log_mae_ci": [
+    0.9684639993312978,
+    1.1561199305013665
+   ],
+   "difference_ci": {
+    "historical_median": [
+     -0.3474432151743683,
+     -0.19831396470803886
+    ],
+    "conditioned_median | player_and_origin": [
+     -0.17046238903949698,
+     -0.03637268949960216
+    ],
+    "hist_gradient_boosting | player_and_origin": [
+     0.1480126444048976,
+     0.33083517921792177
+    ]
+   }
+  },
+  "ridge | known_destination": {
+   "log_mae_ci": [
+    0.6468750721983779,
+    0.7747581923638793
+   ],
+   "difference_ci": {
+    "historical_median": [
+     -0.7350306491228366,
+     -0.5202607947911582
+    ],
+    "conditioned_median | player_and_origin": [
+     -0.5553779214236743,
+     -0.35184468435027416
+    ],
+    "conditioned_median | known_destination": [
+     -0.4454975684958772,
+     -0.2593584926698621
+    ],
+    "hist_gradient_boosting | player_and_origin": [
+     -0.1894887197040452,
+     -0.03547613899595883
+    ]
+   }
+  },
+  "hist_gradient_boosting | known_destination": {
+   "log_mae_ci": [
+    0.5922292668589544,
+    0.7195257540286278
+   ],
+   "difference_ci": {
+    "historical_median": [
+     -0.781676486277682,
+     -0.5793357430558342
+    ],
+    "conditioned_median | player_and_origin": [
+     -0.6058129661308872,
+     -0.41175458453108565
+    ],
+    "conditioned_median | known_destination": [
+     -0.4979225679282862,
+     -0.3161747920830199
+    ],
+    "hist_gradient_boosting | player_and_origin": [
+     -0.23676928521265794,
+     -0.0983582492374138
+    ]
+   }
+  }
+ },
+ "subgroups": {
+  "hist_gradient_boosting | player_and_origin": [
+   {
+    "group": "reported fee band",
+    "value": "<\u20ac1m",
+    "n": 24,
+    "log_mae": 2.3595409141064656,
+    "mean_log_error": 2.3595409141064656,
+    "median_ratio": 10.850864635864077,
+    "median_ae_eur": 3046970.286214877
+   },
+   {
+    "group": "reported fee band",
+    "value": "\u20ac15\u201340m",
+    "n": 108,
+    "log_mae": 0.5941483158071906,
+    "mean_log_error": -0.4778602567363383,
+    "median_ratio": 0.6766598833826245,
+    "median_ae_eur": 8029894.032253914
+   },
+   {
+    "group": "reported fee band",
+    "value": "\u20ac1\u20135m",
+    "n": 54,
+    "log_mae": 1.0659730808563568,
+    "mean_log_error": 0.8372148265705555,
+    "median_ratio": 2.1759310223964836,
+    "median_ae_eur": 3214073.3075227393
+   },
+   {
+    "group": "reported fee band",
+    "value": "\u20ac40m+",
+    "n": 49,
+    "log_mae": 0.7278484050083043,
+    "mean_log_error": -0.7214949740388636,
+    "median_ratio": 0.5105748648297112,
+    "median_ae_eur": 26807129.537804775
+   },
+   {
+    "group": "reported fee band",
+    "value": "\u20ac5\u201315m",
+    "n": 80,
+    "log_mae": 0.5659231984869555,
+    "mean_log_error": -0.04723471178451892,
+    "median_ratio": 1.047600297627755,
+    "median_ae_eur": 4161300.314112195
+   },
+   {
+    "group": "model-expectation tercile",
+    "value": "high",
+    "n": 105,
+    "log_mae": 0.5859472144155303,
+    "mean_log_error": 0.13786418221132127,
+    "median_ratio": 0.9386348173028185,
+    "median_ae_eur": 10518193.493570808
+   },
+   {
+    "group": "model-expectation tercile",
+    "value": "low",
+    "n": 105,
+    "log_mae": 1.056998618712298,
+    "mean_log_error": -0.08046149903693736,
+    "median_ratio": 0.6778110435460076,
+    "median_ae_eur": 3198083.8622129997
+   },
+   {
+    "group": "model-expectation tercile",
+    "value": "middle",
+    "n": 105,
+    "log_mae": 0.8265586824563466,
+    "mean_log_error": 0.04828916611299502,
+    "median_ratio": 0.8744718503432731,
+    "median_ae_eur": 8167098.236365888
+   },
+   {
+    "group": "season",
+    "value": "2024",
+    "n": 126,
+    "log_mae": 0.8451066000472626,
+    "mean_log_error": 0.0317779531874713,
+    "median_ratio": 0.7961439537297633,
+    "median_ae_eur": 8114510.516716386
+   },
+   {
+    "group": "season",
+    "value": "2025",
+    "n": 189,
+    "log_mae": 0.808542553070811,
+    "mean_log_error": 0.03753239192356298,
+    "median_ratio": 0.8957366462870553,
+    "median_ae_eur": 6361063.410480186
+   },
+   {
+    "group": "position",
+    "value": "DF",
+    "n": 88,
+    "log_mae": 0.8016198429406249,
+    "mean_log_error": 0.12462830762099482,
+    "median_ratio": 0.9367415604462439,
+    "median_ae_eur": 6909138.79852307
+   },
+   {
+    "group": "position",
+    "value": "FW",
+    "n": 142,
+    "log_mae": 0.788234111380486,
+    "mean_log_error": -0.017469119763133763,
+    "median_ratio": 0.8095005244543131,
+    "median_ae_eur": 7820201.868390912
+   },
+   {
+    "group": "position",
+    "value": "MF",
+    "n": 66,
+    "log_mae": 0.8297628691342748,
+    "mean_log_error": 0.1015142951120584,
+    "median_ratio": 0.9455701388577318,
+    "median_ae_eur": 7571150.725701738
+   },
+   {
+    "group": "age band",
+    "value": "22\u201325",
+    "n": 144,
+    "log_mae": 0.7753428113714731,
+    "mean_log_error": -0.08303400760775889,
+    "median_ratio": 0.8471999438297089,
+    "median_ae_eur": 7744755.339020505
+   },
+   {
+    "group": "age band",
+    "value": "26\u201329",
+    "n": 56,
+    "log_mae": 0.8305270442054695,
+    "mean_log_error": 0.1894498043649711,
+    "median_ratio": 0.9442773112150511,
+    "median_ae_eur": 7968867.206655843
+   },
+   {
+    "group": "age band",
+    "value": "30+",
+    "n": 21,
+    "log_mae": 0.6292503480437491,
+    "mean_log_error": -0.23574575665551106,
+    "median_ratio": 0.789646576773961,
+    "median_ae_eur": 4176736.1589579107
+   },
+   {
+    "group": "age band",
+    "value": "<22",
+    "n": 94,
+    "log_mae": 0.9353706118555448,
+    "mean_log_error": 0.1850639693193555,
+    "median_ratio": 0.8783628913622845,
+    "median_ae_eur": 6584203.084677154
+   },
+   {
+    "group": "origin country",
+    "value": "England",
+    "n": 141,
+    "log_mae": 0.7983307706728626,
+    "mean_log_error": 0.12729731754815513,
+    "median_ratio": 0.8523768528311771,
+    "median_ae_eur": 9910902.258617235
+   },
+   {
+    "group": "origin country",
+    "value": "France",
+    "n": 23,
+    "log_mae": 0.6572794324041632,
+    "mean_log_error": 0.16896370070754074,
+    "median_ratio": 0.9708363196428356,
+    "median_ae_eur": 6284286.282397864
+   },
+   {
+    "group": "origin country",
+    "value": "Germany",
+    "n": 23,
+    "log_mae": 0.7277966289351849,
+    "mean_log_error": -0.5048079659440561,
+    "median_ratio": 0.6563170170709117,
+    "median_ae_eur": 8534806.03636638
+   },
+   {
+    "group": "origin country",
+    "value": "Italy",
+    "n": 22,
+    "log_mae": 0.7476156565786515,
+    "mean_log_error": -0.045045957658719035,
+    "median_ratio": 0.8985827457492651,
+    "median_ae_eur": 6878067.770746124
+   },
+   {
+    "group": "origin country",
+    "value": "Scotland",
+    "n": 21,
+    "log_mae": 0.929413896067927,
+    "mean_log_error": 0.2989886585720039,
+    "median_ratio": 1.012725116428714,
+    "median_ae_eur": 2119038.5053742346
+   },
+   {
+    "group": "destination country",
+    "value": "England",
+    "n": 181,
+    "log_mae": 0.7720733193297602,
+    "mean_log_error": -0.2453711306337389,
+    "median_ratio": 0.6989184700845955,
+    "median_ae_eur": 8534806.03636638
+   },
+   {
+    "group": "destination country",
+    "value": "Scotland",
+    "n": 27,
+    "log_mae": 1.2150029173782517,
+    "mean_log_error": 0.9377263917502809,
+    "median_ratio": 2.8264772523024506,
+    "median_ae_eur": 2558812.8250875683
+   },
+   {
+    "group": "origin big five",
+    "value": "False",
+    "n": 92,
+    "log_mae": 0.9206297330940083,
+    "mean_log_error": 0.09390252400503997,
+    "median_ratio": 0.9245457802855612,
+    "median_ae_eur": 3616063.203383204
+   },
+   {
+    "group": "origin big five",
+    "value": "True",
+    "n": 223,
+    "log_mae": 0.78295981476094,
+    "mean_log_error": 0.01102516577000498,
+    "median_ratio": 0.8395113910987504,
+    "median_ae_eur": 8933939.883058628
+   },
+   {
+    "group": "destination big five",
+    "value": "False",
+    "n": 75,
+    "log_mae": 1.0302420385971771,
+    "mean_log_error": 0.6971748597591177,
+    "median_ratio": 1.721696073326554,
+    "median_ae_eur": 3125952.895695132
+   },
+   {
+    "group": "destination big five",
+    "value": "True",
+    "n": 240,
+    "log_mae": 0.7584575885064588,
+    "mean_log_error": -0.17162695961149604,
+    "median_ratio": 0.7704243039577923,
+    "median_ae_eur": 8329229.386468649
+   },
+   {
+    "group": "player seen in fitting data",
+    "value": "False",
+    "n": 284,
+    "log_mae": 0.8489517932654449,
+    "mean_log_error": 0.05158372656216956,
+    "median_ratio": 0.895175430290461,
+    "median_ae_eur": 7080844.981821068
+   },
+   {
+    "group": "player seen in fitting data",
+    "value": "True",
+    "n": 31,
+    "log_mae": 0.586956930611355,
+    "mean_log_error": -0.11458497317681827,
+    "median_ratio": 0.7744414774886457,
+    "median_ae_eur": 8225758.125787546
+   },
+   {
+    "group": "career history",
+    "value": "ok",
+    "n": 310,
+    "log_mae": 0.8170420560629312,
+    "mean_log_error": 0.039268818942541535,
+    "median_ratio": 0.872106180476537,
+    "median_ae_eur": 7298408.743892912
+   },
+   {
+    "group": "option loan at the buyer",
+    "value": "False",
+    "n": 308,
+    "log_mae": 0.8230840679794793,
+    "mean_log_error": 0.03357255144032659,
+    "median_ratio": 0.8693648441682587,
+    "median_ae_eur": 7016788.539120093
+   }
+  ],
+  "hist_gradient_boosting | known_destination": [
+   {
+    "group": "reported fee band",
+    "value": "<\u20ac1m",
+    "n": 24,
+    "log_mae": 1.6143494995139662,
+    "mean_log_error": 1.6080228404410963,
+    "median_ratio": 6.1771669913776455,
+    "median_ae_eur": 1716887.071330402
+   },
+   {
+    "group": "reported fee band",
+    "value": "\u20ac15\u201340m",
+    "n": 108,
+    "log_mae": 0.5062951335442053,
+    "mean_log_error": -0.3243709034839463,
+    "median_ratio": 0.7764373200740304,
+    "median_ae_eur": 8549868.210407
+   },
+   {
+    "group": "reported fee band",
+    "value": "\u20ac1\u20135m",
+    "n": 54,
+    "log_mae": 0.7758448946494896,
+    "mean_log_error": 0.5208405832322937,
+    "median_ratio": 1.6124034006787957,
+    "median_ae_eur": 2220065.7793067903
+   },
+   {
+    "group": "reported fee band",
+    "value": "\u20ac40m+",
+    "n": 49,
+    "log_mae": 0.4525760933156135,
+    "mean_log_error": -0.43663353447078307,
+    "median_ratio": 0.6685453180545644,
+    "median_ae_eur": 18934987.37163239
+   },
+   {
+    "group": "reported fee band",
+    "value": "\u20ac5\u201315m",
+    "n": 80,
+    "log_mae": 0.6148570096119272,
+    "mean_log_error": 0.059337027682779264,
+    "median_ratio": 1.0138759762109462,
+    "median_ae_eur": 5483200.038467568
+   },
+   {
+    "group": "model-expectation tercile",
+    "value": "high",
+    "n": 105,
+    "log_mae": 0.4481678866205542,
+    "mean_log_error": 0.0521766808729112,
+    "median_ratio": 0.9050273176055244,
+    "median_ae_eur": 12879929.488965236
+   },
+   {
+    "group": "model-expectation tercile",
+    "value": "low",
+    "n": 105,
+    "log_mae": 0.8970115378753086,
+    "mean_log_error": 0.08310894516567557,
+    "median_ratio": 1.0291904187575798,
+    "median_ae_eur": 2314677.4703106964
+   },
+   {
+    "group": "model-expectation tercile",
+    "value": "middle",
+    "n": 105,
+    "log_mae": 0.6232460618241471,
+    "mean_log_error": 0.007931527432060275,
+    "median_ratio": 0.8295341960555622,
+    "median_ae_eur": 7420668.628554796
+   },
+   {
+    "group": "season",
+    "value": "2024",
+    "n": 126,
+    "log_mae": 0.6563408415070753,
+    "mean_log_error": 0.09666169374987309,
+    "median_ratio": 0.9153579568646109,
+    "median_ae_eur": 6598621.192653927
+   },
+   {
+    "group": "season",
+    "value": "2025",
+    "n": 189,
+    "log_mae": 0.6560091536175108,
+    "mean_log_error": 0.01512395609488852,
+    "median_ratio": 0.872475654688128,
+    "median_ae_eur": 6842851.681375571
+   },
+   {
+    "group": "position",
+    "value": "DF",
+    "n": 88,
+    "log_mae": 0.7131457862428235,
+    "mean_log_error": 0.1487242124297907,
+    "median_ratio": 1.0692706042180684,
+    "median_ae_eur": 7384221.13421447
+   },
+   {
+    "group": "position",
+    "value": "FW",
+    "n": 142,
+    "log_mae": 0.6228178490660726,
+    "mean_log_error": -0.03537092704488552,
+    "median_ratio": 0.8312815595196836,
+    "median_ae_eur": 6927706.846554202
+   },
+   {
+    "group": "position",
+    "value": "MF",
+    "n": 66,
+    "log_mae": 0.6560282613401895,
+    "mean_log_error": 0.0810084649866257,
+    "median_ratio": 0.9140252918958924,
+    "median_ae_eur": 6150959.858210724
+   },
+   {
+    "group": "age band",
+    "value": "22\u201325",
+    "n": 144,
+    "log_mae": 0.6189218794456058,
+    "mean_log_error": -0.034806502489918234,
+    "median_ratio": 0.8461870161229514,
+    "median_ae_eur": 7684875.616985381
+   },
+   {
+    "group": "age band",
+    "value": "26\u201329",
+    "n": 56,
+    "log_mae": 0.7764148129652924,
+    "mean_log_error": 0.1976891205118064,
+    "median_ratio": 1.002957627561518,
+    "median_ae_eur": 7857045.874756865
+   },
+   {
+    "group": "age band",
+    "value": "30+",
+    "n": 21,
+    "log_mae": 0.5875733672086374,
+    "mean_log_error": -0.22116770812108544,
+    "median_ratio": 0.8757956235270231,
+    "median_ae_eur": 2219002.9685786515
+   },
+   {
+    "group": "age band",
+    "value": "<22",
+    "n": 94,
+    "log_mae": 0.6568261189999578,
+    "mean_log_error": 0.1449347722856149,
+    "median_ratio": 0.994465119873045,
+    "median_ae_eur": 5616579.92963389
+   },
+   {
+    "group": "origin country",
+    "value": "England",
+    "n": 141,
+    "log_mae": 0.6456095000357268,
+    "mean_log_error": -0.018627380419616618,
+    "median_ratio": 0.8365189439498805,
+    "median_ae_eur": 7638314.846392457
+   },
+   {
+    "group": "origin country",
+    "value": "France",
+    "n": 23,
+    "log_mae": 0.5515944316900623,
+    "mean_log_error": 0.3292857488624416,
+    "median_ratio": 1.3094129129083427,
+    "median_ae_eur": 6498301.617578078
+   },
+   {
+    "group": "origin country",
+    "value": "Germany",
+    "n": 23,
+    "log_mae": 0.5360304814264432,
+    "mean_log_error": -0.17041784085688852,
+    "median_ratio": 0.8061230000458927,
+    "median_ae_eur": 12025312.201094285
+   },
+   {
+    "group": "origin country",
+    "value": "Italy",
+    "n": 22,
+    "log_mae": 0.5570567075752176,
+    "mean_log_error": 0.009681046239856399,
+    "median_ratio": 0.7449624535128525,
+    "median_ae_eur": 7963364.389750854
+   },
+   {
+    "group": "origin country",
+    "value": "Scotland",
+    "n": 21,
+    "log_mae": 0.9303701777967894,
+    "mean_log_error": -0.03599417223887545,
+    "median_ratio": 0.8288946458557678,
+    "median_ae_eur": 2219002.9685786515
+   },
+   {
+    "group": "destination country",
+    "value": "England",
+    "n": 181,
+    "log_mae": 0.5679218856712107,
+    "mean_log_error": 0.05619348544650457,
+    "median_ratio": 0.9022620783499669,
+    "median_ae_eur": 8451118.272557106
+   },
+   {
+    "group": "destination country",
+    "value": "Scotland",
+    "n": 27,
+    "log_mae": 0.8004788655852487,
+    "mean_log_error": 0.4954193739797069,
+    "median_ratio": 1.4952278069991058,
+    "median_ae_eur": 1375569.5440278333
+   },
+   {
+    "group": "origin big five",
+    "value": "False",
+    "n": 92,
+    "log_mae": 0.7419472203340167,
+    "mean_log_error": 0.1009487533526362,
+    "median_ratio": 1.0852453667211857,
+    "median_ae_eur": 3696851.6713048867
+   },
+   {
+    "group": "origin big five",
+    "value": "True",
+    "n": 223,
+    "log_mae": 0.620742295035298,
+    "mean_log_error": 0.025787066394508562,
+    "median_ratio": 0.8629211968839845,
+    "median_ae_eur": 7638314.846392457
+   },
+   {
+    "group": "destination big five",
+    "value": "False",
+    "n": 75,
+    "log_mae": 0.8228179474124869,
+    "mean_log_error": 0.21777554595394066,
+    "median_ratio": 1.1064126679557764,
+    "median_ae_eur": 2221128.590034929
+   },
+   {
+    "group": "destination big five",
+    "value": "True",
+    "n": 240,
+    "log_mae": 0.6040555416986021,
+    "mean_log_error": -0.00539735346719837,
+    "median_ratio": 0.8588991550532266,
+    "median_ae_eur": 8179394.569011007
+   },
+   {
+    "group": "player seen in fitting data",
+    "value": "False",
+    "n": 284,
+    "log_mae": 0.6689692040663919,
+    "mean_log_error": 0.06247284994441336,
+    "median_ratio": 0.9081592351782686,
+    "median_ae_eur": 6452990.941971944
+   },
+   {
+    "group": "player seen in fitting data",
+    "value": "True",
+    "n": 31,
+    "log_mae": 0.5386265196369588,
+    "mean_log_error": -0.08724155709017585,
+    "median_ratio": 0.8275042549158662,
+    "median_ae_eur": 7408389.03885687
+   },
+   {
+    "group": "career history",
+    "value": "ok",
+    "n": 310,
+    "log_mae": 0.6543983402214064,
+    "mean_log_error": 0.054202991855694334,
+    "median_ratio": 0.8890288509384949,
+    "median_ae_eur": 6843431.397027645
+   },
+   {
+    "group": "option loan at the buyer",
+    "value": "False",
+    "n": 308,
+    "log_mae": 0.6567305441345332,
+    "mean_log_error": 0.04722591180271742,
+    "median_ratio": 0.8742782699165244,
+    "median_ae_eur": 6643931.868260061
+   }
+  ]
+ },
+ "coverage_by_group": {
+  "hist_gradient_boosting | player_and_origin": [
+   {
+    "group": "season",
+    "value": "2024",
+    "n": 126,
+    "level": 0.8,
+    "coverage": 0.8253968253968254
+   },
+   {
+    "group": "season",
+    "value": "2024",
+    "n": 126,
+    "level": 0.9,
+    "coverage": 0.8968253968253969
+   },
+   {
+    "group": "season",
+    "value": "2025",
+    "n": 189,
+    "level": 0.8,
+    "coverage": 0.798941798941799
+   },
+   {
+    "group": "season",
+    "value": "2025",
+    "n": 189,
+    "level": 0.9,
+    "coverage": 0.8835978835978836
+   },
+   {
+    "group": "reported fee band",
+    "value": "<\u20ac1m",
+    "n": 24,
+    "level": 0.8,
+    "coverage": null
+   },
+   {
+    "group": "reported fee band",
+    "value": "<\u20ac1m",
+    "n": 24,
+    "level": 0.9,
+    "coverage": 0.25
+   },
+   {
+    "group": "reported fee band",
+    "value": "\u20ac15\u201340m",
+    "n": 108,
+    "level": 0.8,
+    "coverage": 0.8888888888888888
+   },
+   {
+    "group": "reported fee band",
+    "value": "\u20ac15\u201340m",
+    "n": 108,
+    "level": 0.9,
+    "coverage": null
+   },
+   {
+    "group": "reported fee band",
+    "value": "\u20ac1\u20135m",
+    "n": 54,
+    "level": 0.8,
+    "coverage": 0.6851851851851852
+   },
+   {
+    "group": "reported fee band",
+    "value": "\u20ac1\u20135m",
+    "n": 54,
+    "level": 0.9,
+    "coverage": 0.8148148148148148
+   },
+   {
+    "group": "reported fee band",
+    "value": "\u20ac40m+",
+    "n": 49,
+    "level": 0.8,
+    "coverage": 0.8571428571428571
+   },
+   {
+    "group": "reported fee band",
+    "value": "\u20ac40m+",
+    "n": 49,
+    "level": 0.9,
+    "coverage": null
+   },
+   {
+    "group": "reported fee band",
+    "value": "\u20ac5\u201315m",
+    "n": 80,
+    "level": 0.8,
+    "coverage": null
+   },
+   {
+    "group": "reported fee band",
+    "value": "\u20ac5\u201315m",
+    "n": 80,
+    "level": 0.9,
+    "coverage": null
+   }
+  ],
+  "hist_gradient_boosting | known_destination": [
+   {
+    "group": "season",
+    "value": "2024",
+    "n": 126,
+    "level": 0.8,
+    "coverage": 0.8253968253968254
+   },
+   {
+    "group": "season",
+    "value": "2024",
+    "n": 126,
+    "level": 0.9,
+    "coverage": 0.9444444444444444
+   },
+   {
+    "group": "season",
+    "value": "2025",
+    "n": 189,
+    "level": 0.8,
+    "coverage": 0.7777777777777778
+   },
+   {
+    "group": "season",
+    "value": "2025",
+    "n": 189,
+    "level": 0.9,
+    "coverage": 0.9576719576719577
+   },
+   {
+    "group": "reported fee band",
+    "value": "<\u20ac1m",
+    "n": 24,
+    "level": 0.8,
+    "coverage": 0.25
+   },
+   {
+    "group": "reported fee band",
+    "value": "<\u20ac1m",
+    "n": 24,
+    "level": 0.9,
+    "coverage": null
+   },
+   {
+    "group": "reported fee band",
+    "value": "\u20ac15\u201340m",
+    "n": 108,
+    "level": 0.8,
+    "coverage": 0.8703703703703703
+   },
+   {
+    "group": "reported fee band",
+    "value": "\u20ac15\u201340m",
+    "n": 108,
+    "level": 0.9,
+    "coverage": null
+   },
+   {
+    "group": "reported fee band",
+    "value": "\u20ac1\u20135m",
+    "n": 54,
+    "level": 0.8,
+    "coverage": 0.6666666666666666
+   },
+   {
+    "group": "reported fee band",
+    "value": "\u20ac1\u20135m",
+    "n": 54,
+    "level": 0.9,
+    "coverage": null
+   },
+   {
+    "group": "reported fee band",
+    "value": "\u20ac40m+",
+    "n": 49,
+    "level": 0.8,
+    "coverage": null
+   },
+   {
+    "group": "reported fee band",
+    "value": "\u20ac40m+",
+    "n": 49,
+    "level": 0.9,
+    "coverage": 1.0
+   },
+   {
+    "group": "reported fee band",
+    "value": "\u20ac5\u201315m",
+    "n": 80,
+    "level": 0.8,
+    "coverage": null
+   },
+   {
+    "group": "reported fee band",
+    "value": "\u20ac5\u201315m",
+    "n": 80,
+    "level": 0.9,
+    "coverage": 1.0
+   }
+  ]
+ },
+ "importance": {
+  "hist_gradient_boosting | player_and_origin": [
+   {
+    "feature": "age",
+    "log_mae_increase": 0.1725277561903804,
+    "std": 0.01919398034124556
+   },
+   {
+    "feature": "origin_prior_median_log_fee",
+    "log_mae_increase": 0.10933624088833364,
+    "std": 0.02254427711983454
+   },
+   {
+    "feature": "national_caps",
+    "log_mae_increase": 0.07907911667796347,
+    "std": 0.01974008704056305
+   },
+   {
+    "feature": "latest_spell_apps",
+    "log_mae_increase": 0.06170226481328953,
+    "std": 0.011646032292498219
+   },
+   {
+    "feature": "career_apps",
+    "log_mae_increase": 0.04862726378513384,
+    "std": 0.013346657287167754
+   },
+   {
+    "feature": "origin_country",
+    "log_mae_increase": 0.03557085704681566,
+    "std": 0.011828014434521293
+   },
+   {
+    "feature": "senior_spells",
+    "log_mae_increase": 0.01876718426107894,
+    "std": 0.008313393149433405
+   },
+   {
+    "feature": "latest_spell_goals",
+    "log_mae_increase": 0.0186101133739369,
+    "std": 0.006446684746979421
+   },
+   {
+    "feature": "career_goals",
+    "log_mae_increase": 0.014653655154941186,
+    "std": 0.00584507502886862
+   },
+   {
+    "feature": "years_since_debut",
+    "log_mae_increase": 0.01334437129169777,
+    "std": 0.006526367696236687
+   },
+   {
+    "feature": "position_group",
+    "log_mae_increase": 0.010079864890490042,
+    "std": 0.003386946402765669
+   },
+   {
+    "feature": "goals_per_app",
+    "log_mae_increase": 0.008613502755094921,
+    "std": 0.0056257086862503795
+   },
+   {
+    "feature": "origin_big5",
+    "log_mae_increase": 0.0062221357153041165,
+    "std": 0.005440468620292988
+   },
+   {
+    "feature": "origin_prior_paid_per_window",
+    "log_mae_increase": 0.006015033751227722,
+    "std": 0.004408746126526991
+   },
+   {
+    "feature": "parent_clubs",
+    "log_mae_increase": 0.004245396956583508,
+    "std": 0.003469999651855544
+   },
+   {
+    "feature": "window_year",
+    "log_mae_increase": 0.0,
+    "std": 0.0
+   }
+  ],
+  "hist_gradient_boosting | known_destination": [
+   {
+    "feature": "dest_prior_median_log_fee",
+    "log_mae_increase": 0.3248421952035476,
+    "std": 0.025210639140702755
+   },
+   {
+    "feature": "origin_prior_median_log_fee",
+    "log_mae_increase": 0.07809996851114265,
+    "std": 0.012998927482567625
+   },
+   {
+    "feature": "age",
+    "log_mae_increase": 0.050128565416443296,
+    "std": 0.011881147249627954
+   },
+   {
+    "feature": "national_caps",
+    "log_mae_increase": 0.031434973984413264,
+    "std": 0.008713983489426017
+   },
+   {
+    "feature": "dest_country",
+    "log_mae_increase": 0.02425969227529449,
+    "std": 0.007752943941387794
+   },
+   {
+    "feature": "latest_spell_apps",
+    "log_mae_increase": 0.020955270216765808,
+    "std": 0.00828916486034116
+   },
+   {
+    "feature": "dest_big5",
+    "log_mae_increase": 0.01763355560811077,
+    "std": 0.00432202038487329
+   },
+   {
+    "feature": "origin_country",
+    "log_mae_increase": 0.015558325174533299,
+    "std": 0.008110910502432376
+   },
+   {
+    "feature": "goals_per_app",
+    "log_mae_increase": 0.014886367192438344,
+    "std": 0.004520194504337899
+   },
+   {
+    "feature": "career_apps",
+    "log_mae_increase": 0.014170694258220063,
+    "std": 0.007023174022543169
+   },
+   {
+    "feature": "latest_spell_goals",
+    "log_mae_increase": 0.011821225932524548,
+    "std": 0.0026531404148045965
+   },
+   {
+    "feature": "career_goals",
+    "log_mae_increase": 0.007709027531404983,
+    "std": 0.002203877416370588
+   },
+   {
+    "feature": "origin_big5",
+    "log_mae_increase": 0.005930730265912609,
+    "std": 0.00266140523037673
+   },
+   {
+    "feature": "dest_prior_paid_per_window",
+    "log_mae_increase": 0.0053075811903353694,
+    "std": 0.002920682017112649
+   },
+   {
+    "feature": "origin_prior_paid_per_window",
+    "log_mae_increase": 0.004658675170296556,
+    "std": 0.0014125440838966977
+   },
+   {
+    "feature": "window_year",
+    "log_mae_increase": 0.0,
+    "std": 0.0
+   },
+   {
+    "feature": "parent_clubs",
+    "log_mae_increase": -0.0002331051848466381,
+    "std": 0.0012139725287471019
+   },
+   {
+    "feature": "position_group",
+    "log_mae_increase": -0.000744354543969028,
+    "std": 0.001028103814757764
+   },
+   {
+    "feature": "years_since_debut",
+    "log_mae_increase": -0.0011073560502621316,
+    "std": 0.0033491329457157742
+   },
+   {
+    "feature": "senior_spells",
+    "log_mae_increase": -0.0045917520608973915,
+    "std": 0.003203038101273915
+   }
+  ]
+ },
+ "wider_cohort_only": {},
+ "hidden_groups": {
+  "hist_gradient_boosting | player_and_origin": 52,
+  "hist_gradient_boosting | known_destination": 52
+ }
+}

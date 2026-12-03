@@ -1,0 +1,74 @@
+{
+ "protocol_version": 2,
+ "seed": 20261202,
+ "splits": {
+  "train": [
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021
+  ],
+  "validation": [
+   2022
+  ],
+  "calibration": [
+   2023
+  ],
+  "holdout": [
+   2024,
+   2025
+  ]
+ },
+ "selected": {
+  "player_and_origin": "hist_gradient_boosting",
+  "known_destination": "hist_gradient_boosting"
+ },
+ "primary_variant": "known_destination",
+ "params": {
+  "historical_median": {},
+  "conditioned_median | player_and_origin": {
+   "min_group_size": 10
+  },
+  "ridge | player_and_origin": {
+   "alpha": 30.0
+  },
+  "hist_gradient_boosting | player_and_origin": {
+   "loss": "squared_error",
+   "learning_rate": 0.02,
+   "max_leaf_nodes": 31,
+   "min_samples_leaf": 30,
+   "max_iter": 300
+  },
+  "conditioned_median | known_destination": {
+   "min_group_size": 10
+  },
+  "ridge | known_destination": {
+   "alpha": 1.0
+  },
+  "hist_gradient_boosting | known_destination": {
+   "loss": "squared_error",
+   "learning_rate": 0.02,
+   "max_leaf_nodes": 15,
+   "min_samples_leaf": 10,
+   "max_iter": 300
+  }
+ },
+ "counts": {
+  "train": 856,
+  "validation": 116,
+  "calibration": 171,
+  "holdout_untouched": 315
+ },
+ "fingerprints": {
+  "data/processed/transfers.csv": "58116d9cdf69d497b9d2b6e55621e04373328963c8dc75e07d27136fe743bf8c",
+  "configs/evaluation.toml": "ebf7a141dc25f155f748a3403eaf25d01314ac625bbac1adf680117203745dd6",
+  "configs/sources.toml": "0f108662607f86d055e1eba3c1598919b0be90a2954e6327c70092e3af1ba190",
+  "configs/announcement_review.csv": "5c277d95f4406814c097ddf8e85efd178cd1cca2c450b7ab268d72cdd2280aef",
+  "configs/source_manifest.json": "7d0054daa4c0d94a6eba51b59d29e3e6f6a54992d969e23fb6a0b6120ca93ba1",
+  "configs/wikipedia_revisions.json": "b1ae2cfb0c7900de8230de5fc2a01179192c138f319282edd6cea7cad615f500",
+  "configs/player_revisions.json": "517ef88c14ae5339c270e5eac20aabac55474346b20fac3da78af8fb3d9706dd"
+ }
+}

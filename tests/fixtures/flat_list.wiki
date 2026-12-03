@@ -1,0 +1,30 @@
+Synthetic fixture. All players, clubs and amounts are invented.
+
+==Transfers==
+{| class="wikitable sortable"
+|-
+!Date
+!Name
+!Moving from
+!Moving to
+!Fee
+|-
+|rowspan="2"|{{dts|format=dmy|2018|7|1}}
+|{{sort|Alpha, Ann|{{flagicon|POR}} [[Ann Alpha]]}}
+|[[North Town F.C.|North Town]]
+|[[South City F.C.|South City]]
+|{{ntsh|2500000}}£2.5m<ref name="n">{{cite web|url=https://www.example.org/a|title=x}}</ref>
+|-
+|{{sortname|Bo|Beta|dab=footballer}}
+|[[North Town F.C.|North Town]]
+|[[South City F.C.|South City]]
+|Undisclosed<ref name="n"/>
+|-
+|{{dts|2018-07-03|format=dmy}} || [[Cy Gamma]] || [[East Rovers]] || [[South City F.C.|South City]] || Free
+|-
+|{{dts|2018-07-04|format=dmy}} || [[Di Delta]] || [[East Rovers]] || [[North Town F.C.|North Town]] || Loan, €5M
+|-
+|{{dts|2018-07-05|format=dmy}} || [[Ed Epsilon]] || [[East Rovers]] || [[North Town F.C.|North Town]] || €14+5M<!-- a comment -->
+|-
+|{{dts|2018-07-06|format=dmy}} || [[Flo Zeta]] || [[East Rovers]] || [[North Town F.C.|North Town]] || €27,500,000[[#Notes|<sup>2</sup>]]
+|}

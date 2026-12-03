@@ -1,0 +1,14 @@
+Synthetic fixture. The player and clubs are invented.
+{{Short description|invented}}
+{{Infobox football biography
+| name = Ann Alpha
+| position = [[Midfielder#Winger|Winger]], [[Forward (association football)|forward]]
+| youthyears1 = 2008–2012 | youthclubs1 = [[Youth Club]]
+| years1 = 2012–2015 | clubs1 = [[East Rovers]] | caps1 = 40 | goals1 = 4
+| years2 = 2014 | clubs2 = → [[Far Town]] (loan) | caps2 = 10 | goals2 = 1
+| years3 = 2015– | clubs3 = [[North Town F.C.|North Town]] | caps3 = 50<ref>{{cite web|url=https://example.org}}</ref> | goals3 = 15
+| years4 = 2020– | clubs4 = [[Future Club]] | caps4 = 99 | goals4 = 99
+| nationalyears1 = 2012–2013 | nationalteam1 = [[Nowhere U21]] | nationalcaps1 = 8
+| nationalyears2 = 2016– | nationalteam2 = [[Nowhere national football team|Nowhere]] | nationalcaps2 = 3
+}}
+Text after the infobox.
